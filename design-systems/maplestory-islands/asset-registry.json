@@ -15,7 +15,14 @@
     "reported_pilot_objects": 4,
     "reported_pilot_bytes": 160597663,
     "original_roundtrip_report_inspected": true,
-    "read_only_report_inspected": false
+    "read_only_report_inspected": false,
+    "library_objects": 7,
+    "library_bytes": 6085636,
+    "total_verified_objects": 11,
+    "total_verified_bytes": 166683299,
+    "library_roundtrip_report_inspected": true,
+    "pilot_preservation_verified_in_report": true,
+    "library_report_completed_at": "2026-11-28T18:57:16.275651+00:00"
   },
   "assets": [
     {
@@ -60,8 +67,8 @@
       "sha256": "d158d48d0d6f3b3e0ce28e4af49955bf2f403265a80884fc795cf348438bce49",
       "artistic_status": "approved_master",
       "technical_status": "material_reference_only",
-      "production_authority": "canonical_material_reference_only",
-      "usage": "Character materials; not anatomy, scale, pose or composition authority",
+      "production_authority": "historical_material_reference_only",
+      "usage": "Historical character material reference; superseded by MSI-MASTER-002 for active material authority. Preserve original unchanged.",
       "transfer_verification": "codex_roundtrip_report_inspected_sha256_and_size_match"
     },
     {
@@ -78,6 +85,146 @@
       "production_authority": "historical_archive",
       "usage": "Preservation and research; inspect individual assets and approval scope before use",
       "transfer_verification": "codex_roundtrip_report_inspected_sha256_and_size_match"
+    },
+    {
+      "id": "MSI-MASTER-002",
+      "version": "V3",
+      "name": "Character Texture Master V3",
+      "filename": "MASTER_Island_Character_Texture_V3.jpeg",
+      "source": "Project Sources; approved 2026-11-27",
+      "object_key": "library/v1/masters/MSI-MASTER-002/MASTER_Island_Character_Texture_V3.jpeg",
+      "bytes": 553782,
+      "sha256": "f7316b5711daa242da69ac29a6a6352762d64397f75cae820986eae51472bc46",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "content_type": "image/jpeg",
+      "artistic_status": "approved_master",
+      "technical_status": "material_reference_only",
+      "production_authority": "canonical_material_reference_only",
+      "usage": "Primary material authority only; not anatomy, pose, scale, composition or boss standards",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-MASTER-003",
+      "version": "V1",
+      "name": "Island Composition V1",
+      "filename": "MASTER_Island_Composition_V1%282%29.jpeg",
+      "source": "Project Sources composition master",
+      "object_key": "library/v1/masters/MSI-MASTER-003/MASTER_Island_Composition_V1%282%29.jpeg",
+      "bytes": 357872,
+      "sha256": "6d6e2f1d34d4005e93c141c2c9eb7a4c266fde25898aa192d75e27109f49f269",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/jpeg",
+      "artistic_status": "approved_master",
+      "technical_status": "reference_specific",
+      "production_authority": "canonical_composition_reference",
+      "usage": "Framing, apparent camera, silhouette, combat space and environmental depth; measured composites govern final arrangement",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-MASTER-004",
+      "version": "V1",
+      "name": "Zakum Boss Style V1",
+      "filename": "MASTER_Island_Boss_Style_V1_Zakum.jpeg",
+      "source": "Project Sources boss master",
+      "object_key": "library/v1/masters/MSI-MASTER-004/MASTER_Island_Boss_Style_V1_Zakum.jpeg",
+      "bytes": 542052,
+      "sha256": "b56c12a4c125943911be8817e49ffef99884d848a2d78e8d006a3eeb3c02e8a9",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/jpeg",
+      "artistic_status": "approved_master",
+      "technical_status": "reference_specific",
+      "production_authority": "boss_artistic_reference",
+      "usage": "Boss handcrafted aesthetic; no universal boss ratios or structural scale authority",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-MASTER-005",
+      "version": "V1",
+      "name": "Hero Artistic V1",
+      "filename": "MASTER_Hero_Artistic_V1.png",
+      "source": "H10-R15D original PNG; approved following R16",
+      "object_key": "library/v1/masters/MSI-MASTER-005/MASTER_Hero_Artistic_V1.png",
+      "bytes": 1915321,
+      "sha256": "9bb58a7509f527ee89aa96d96637de7fa47337d736c3464f7ccd8334ee8d7c0d",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/png",
+      "artistic_status": "approved_master",
+      "technical_status": "background_cleanup_and_structural_placement_pending",
+      "production_authority": "hero_specific_artistic_reference",
+      "usage": "Hero identity, hair, expression, armor, cape, Doombringer and offensive pose; not universal anatomy",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-HERO-002",
+      "version": "V1",
+      "name": "Fighter Artistic V1",
+      "filename": "REF_Hero_Artistic_Fighter_V1.jpeg",
+      "source": "User-supplied render; Project Sources",
+      "object_key": "library/v1/heroes/MSI-HERO-002/REF_Hero_Artistic_Fighter_V1.jpeg",
+      "bytes": 340842,
+      "sha256": "85e88a6c643588aad37a67804f6576e6efd2db0ddbd10c98a2583c57ba3483e3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/jpeg",
+      "artistic_status": "approved_reference",
+      "technical_status": "structural_validation_pending",
+      "production_authority": "reference_only",
+      "usage": "Foundational artistic cohesion, photographic quality and right-facing combat orientation",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-HERO-003",
+      "version": "V1",
+      "name": "Mage Artistic V1",
+      "filename": "REF_Hero_Artistic_Mage_V1.jpeg",
+      "source": "User-supplied render; Project Sources",
+      "object_key": "library/v1/heroes/MSI-HERO-003/REF_Hero_Artistic_Mage_V1.jpeg",
+      "bytes": 405302,
+      "sha256": "9062a7de9ff0c50246e2433c978940bb381edfeb8f7b6b200fe2342cade6a970",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/jpeg",
+      "artistic_status": "approved_reference",
+      "technical_status": "display_reference_only",
+      "production_authority": "reference_only",
+      "usage": "Foundational display reference; not preferred encounter pose",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-HERO-004",
+      "version": "M05-B",
+      "name": "Mage M05-B",
+      "filename": "M05B_candidate.png",
+      "source": "Mage M01–M06 development; approved following M06",
+      "object_key": "library/v1/heroes/MSI-HERO-004/M05B_candidate.png",
+      "bytes": 1970465,
+      "sha256": "9d5399261444fd6cf23d5834a7c1335858158c727f4611abe62c42fb39addb07",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/png",
+      "artistic_status": "approved_candidate",
+      "technical_status": "background_cleanup_and_structural_validation_pending",
+      "production_authority": "reference_only",
+      "usage": "Preferred encounter-ready Mage paired with Fighter V1; artistic approval only",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
     }
   ],
   "pending_inventory": [

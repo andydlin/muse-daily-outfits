@@ -44,7 +44,7 @@ The existing prompts remain in their current locations. A future Cubbies design 
 - GitHub: versioned specifications, registry and validation records.
 - Cloudflare R2: approved permanent binary storage in the private `maplestory-islands-assets` bucket; see [asset management](asset-management.md).
 - Project Sources: active production library for frequently used references and working packages.
-- Codex: secure asset retrieval, upload and checksum verification. Direct ChatGPT R2 retrieval remains unvalidated; use verified downloads and attachments as needed.
+- Codex: secure asset retrieval, upload and checksum verification. Authenticated MCP pilot visual retrieval has been tested; independent direct R2 retrieval and automatic ImageGen reference handoff remain unvalidated. Use verified downloads and attachments as needed.
 - Curated reference sheets: human-facing visual overview; individual targeted images: production references.
 - Figma and the private visual portal are deferred; the portal can be revisited when the asset library and metadata are sufficiently mature.
 
@@ -61,6 +61,6 @@ Use stable asset IDs and explicit version, status and scope. Distinguish explora
 7. Expand and validate reusable hero components across classes and poses.
 8. Review a proposed Hero Design System V1.0 release for explicit approval.
 
-Current handoff: Fighter exploration and Ice Lightning Mage F05 artistic candidate acceptance are reported; F04-A4 is the preserved material-refined foundation. Exact F05 structural checks and actual island placement remain unfinished. Initial hair and face sheets are prepared, with R2 upload unconfirmed. The R2 pilot passed as reported by Codex, but underlying reports have not been independently inspected here. See the asset registry for reported keys, hashes and pending inventory. Source files and reported metrics must be independently verified before promotion. These records do not establish new universal rules.
+Current handoff: The original R2 pilot and Permanent Library V1 registration are verified through inspected Codex roundtrip reports. The registry contains 11 objects totaling 166,683,299 bytes. Seven permanent-library originals and four preserved pilot objects are recorded. Project Sources remain active. The deployed MCP V0.2 connector still exposes its original pilot snapshot; library expansion requires separate approval and validation. F05 structural checks, island placement and the initial hair and face sheet uploads remain pending. These records do not establish new universal rules.
 
 Boss, environment and photographic system development can follow independently. No new Blender development is proposed without a demonstrated production deficiency.
