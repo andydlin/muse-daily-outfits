@@ -120,6 +120,28 @@ Distinguish physical equipment from magical effects.
 
 Do not replace distinctive class equipment with generic weapons or decorative effects.
 
+## Action-first character development (approved 2026-11-28)
+
+Develop heroes and bosses directly in class-specific or encounter-specific action poses.
+
+Neutral poses, turnaround sheets and comprehensive multi-angle libraries are not required production deliverables. Create additional poses or orientations only when they address a demonstrated artistic, anatomical or production need.
+
+Develop character identity, anatomy, materials, orientation and posing within the same character development cycle.
+
+Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
+
+Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
+
+Do not regenerate existing approved artwork to enforce the new composition.
+
+Maintain independent artistic and structural validation, character-specific anatomy targets, measured placement, approved reference authority and explicit approval checkpoints.
+
+Standing anatomy calibration remains available for measurement without requiring a neutral character render.
+
+The production efficiency of consistent staging remains a hypothesis to be validated through use.
+
 ## 9. Character Orientation & Pose
 
 Maintain character-appropriate, readable poses and native grounded, hovering, mounted or mechanical staging.
@@ -187,8 +209,8 @@ Preserve source artwork and approved checkpoints. Report limitations, drift, mea
 
 1. Establish artistic identity and reusable components.
 2. Expand the visual reference and individual donor library.
-3. Develop additional characters to address artistic coverage gaps.
-4. Introduce targeted orientation and pose experiments when useful.
+3. Develop additional characters in action poses to address artistic coverage gaps.
+4. Integrate targeted orientation and pose experiments into character development when useful.
 5. Investigate independent character integration.
 6. Validate repeatability before approving broader production standards.
 
