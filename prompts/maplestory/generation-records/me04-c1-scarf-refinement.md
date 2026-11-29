@@ -22,3 +22,7 @@ Preserve the target crop framing and aspect ratio (595 × 260, 119:52). Return e
 
 ## Evaluation gate
 Preserve raw output. Compare material fineness, red color, fold landmarks, silhouette and protected regions at matched scale. Reject unacceptable geometry drift; use only successful material regions for separately approved selective reassembly into ME04-B2. Verify zero changed pixels outside approved scarf mask and inspect full character and uncropped 256 px presentation. No generation or editing performed in preparation. Backend prompt rewrites and reference delivery remain unverified.
+
+## ME04-C1 visual evaluation
+
+One localized crop generated, ID 20f24b4a-49a0-4026-b548-2eab7448b886. Visual comparison shows substantial improvement from embossed maze-like pattern to fine woven textile, convincing fold depth and shadowed underside, slightly more saturated red, minor scarf silhouette/fold drift and unwanted reconstruction of hair, headset, face/visor and machinery. Recommend material donor only, not full crop replacement. For ME04-C2 selective reassembly, propose attenuating original embossed texture and transferring donor weave within original scarf boundaries, retaining original low-frequency shading, color and fold geometry; separate user approval required. Verify zero changed pixels outside scarf mask and inspect full character and 256 px presentation. No additional generation recommended. Visual assessment only; registration, exact drift and pixel differences not measured. Artistic acceptance pending. No permanent standards changed.
