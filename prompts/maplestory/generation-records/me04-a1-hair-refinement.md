@@ -19,3 +19,7 @@ Do not copy the reference hairstyle, brown color, anatomy or composition. Preser
 
 ## Evaluation gate (after generation)
 Preserve raw output. Compare lock silhouette and landmarks against target before selective reassembly. Normalize without distortion only if feasible; reject unacceptable drift. Propose hair-only mask and selective reassembly for separate approval; verify zero changed pixels outside approved mask after assembly. No generation or reassembly performed in preparation. Backend prompt rewrites and reference delivery remain unverified.
+
+## ME04-A1 visual evaluation
+
+Generated one localized crop, generation ID 0434fcb5-d25d-489d-93cd-4d58412391ea. Visual comparison against user-attached target and V3 donor shows denser directional fibers, softer surface finish and improved tactile quality, especially sweeping front locks. Some wispy tips and brighter purple remain; apparent local lock geometry, headset, face and visor drift. Successful material donor candidate, not approved replacement crop or final artwork. Evaluation is visual only; exact raster registration, pixel differences and source/output integrity have not been independently measured. Recommend separate approval for geometry-preserving selective hair reassembly into ME03-A, with original silhouette and non-hair pixels protected; no additional generation recommended at this stage. User artistic acceptance pending.
