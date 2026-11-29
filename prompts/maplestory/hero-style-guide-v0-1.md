@@ -144,6 +144,8 @@ The production efficiency of consistent staging remains a hypothesis to be valid
 
 ## 9. Character Orientation & Pose
 
+**Directional stance requirement (approved 2026-11-29):** For right-facing grounded humanoid heroes, the screen-left rear foot should generally appear closer to the viewer than the screen-right leading foot. Maintain coherent rightward combat orientation across pelvis, knees, feet, torso and gaze, natural weight distribution, compact anatomy and class-specific action. Avoid poses that read as directed toward the viewer rather than the opponent. Mirror the relationship for left-facing characters when appropriate. This is a default production requirement with character-specific exceptions, not a universal anatomical rule. Mounted, hovering, aerial and unconventional characters retain native staging. Fighter V1 is the primary directional stance example; Character Texture V3 supplies supporting visual evidence only and remains a material authority only. The corrected Hero is an artistically accepted stance candidate, not a replacement master. No fixed angles, foot offsets or scale ratios are established. Preserve existing approved artwork.
+
 Maintain character-appropriate, readable poses and native grounded, hovering, mounted or mechanical staging.
 
 Future research may investigate viewpoint control, body rotation, head direction, foreshortening and preservation of identity across orientations.
