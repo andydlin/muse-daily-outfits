@@ -1,7 +1,7 @@
 # MapleStory Islands — Hero Generation Prompt
 
 **Approved 2026-11-27 — Character Texture Master V3:** `MASTER_Island_Character_Texture_V3.jpeg` is the primary island character material authority only. Preserve V2 unchanged as a historical material reference. V3 demonstrates refined plush-like sculpted hair across Warrior, Ice/Lightning Mage and Mechanic, plus material construction details. It does not establish anatomy, pose, scale, composition or boss standards. Original JPEG SHA-256: `f7316b5711daa242da69ac29a6a6352762d64397f75cae820986eae51472bc46`. Project Sources available; permanent R2 registration verified as MSI-MASTER-002.
-Version 1.4 — action-first development and default staging 2026-11-28
+Version 1.5 — directional stance requirement 2026-11-29
 
 ## Usage and version control
 Read the current [Hero Style Guide](hero-style-guide-v0-1.md), [Floating Islands](floating-islands.md), [Hybrid Assembly V3](hybrid-assembly-workflow-v3.md), [scale and camera](hero-boss-island-master-v1.md), [hero pairing](hero-pairing.md) and [shared materials](../shared/plush-materials.md). This is the editable, reusable authored prompt, not a recovered verbatim internal image-generator prompt. Canonical specifications and approved structural composites retain authority.
@@ -33,6 +33,8 @@ Develop character identity, anatomy, materials, orientation and posing within th
 Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
 
 Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+**Directional stance requirement (approved 2026-11-29):** For right-facing grounded humanoid heroes, the screen-left rear foot should generally appear closer to the viewer than the screen-right leading foot. Maintain coherent rightward combat orientation across pelvis, knees, feet, torso and gaze, natural weight distribution, compact anatomy and class-specific action. Avoid poses that read as directed toward the viewer rather than the opponent. Mirror the relationship for left-facing characters when appropriate. This is a default production requirement with character-specific exceptions, not a universal anatomical rule. Mounted, hovering, aerial and unconventional characters retain native staging. Fighter V1 is the primary directional stance example; Character Texture V3 supplies supporting visual evidence only and remains a material authority only. The corrected Hero is an artistically accepted stance candidate, not a replacement master. No fixed angles, foot offsets or scale ratios are established. Preserve existing approved artwork.
 
 Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
 
@@ -71,7 +73,7 @@ Faces are smooth matte anime-inspired, with soft dimensional contours, restraine
 
 Use Character Texture Master V3 for materials only: fine restrained fabric weave, delicate stitching, subtle leather grain, satin-matte metal, short controlled fur, distinct painted machinery and appropriate luminous/translucent magical materials. Preserve material separation. Avoid glossy plastic and generic CGI. Apply [REFERENCES] only within their assigned roles.
 
-Preserve [EQUIPMENT] with believable physical construction, coherent grip and readable silhouette. Distinguish weapons from energy effects. Follow [POSE] and [APPROVED EFFECTS OR NONE].
+Preserve [EQUIPMENT] with believable physical construction, coherent grip and readable silhouette. Distinguish weapons from energy effects. Follow [POSE] and [APPROVED EFFECTS OR NONE]. For right-facing grounded humanoid heroes, the screen-left rear foot should generally appear closer to the viewer than the screen-right leading foot. Maintain coherent rightward combat orientation across pelvis, knees, feet, torso and gaze, natural weight distribution, compact anatomy and class-specific action. Avoid poses that read as directed toward the viewer rather than the opponent. Mirror the relationship for left-facing characters when appropriate. This is a default production requirement with character-specific exceptions, not a universal anatomical rule. Mounted, hovering, aerial and unconventional characters retain native staging. Fighter V1 is the primary directional stance example; Character Texture V3 supplies supporting visual evidence only and remains a material authority only. The corrected Hero is an artistically accepted stance candidate, not a replacement master. No fixed angles, foot offsets or scale ratios are established. Preserve existing approved artwork.
 
 For isolated foundations: one complete character on a uniform #F3E6DD background, 1254 × 1254 final canvas, full silhouette visible, soft photographic lighting, no ground plane, exterior shadow, reflection, text or UI.
 
@@ -80,7 +82,7 @@ For localized island insertion or refinement: use the approved clean crop as the
 Return one image per approved step.
 
 ## Validation gate (outside the image prompt)
-Before approving a new character foundation or beginning component refinement, compare crown, chin and foot landmarks, head width, shoulder breadth, torso and limbs against the independently approved targets. Report actual measurements separately from estimates, and distinguish pose and hair/equipment extensions. If anatomy is unacceptable, preserve the candidate and propose a correction for approval. Material quality cannot compensate for anatomical drift. Check identity, equipment, pose, materials and presentation separately; island structural approval remains independent. Preserve approved assets and verify pixel preservation before claiming it.
+Before approving a new character foundation or beginning component refinement, compare crown, chin and foot landmarks, head width, shoulder breadth, torso and limbs against the independently approved targets. Report actual measurements separately from estimates, and distinguish pose and hair/equipment extensions. If anatomy is unacceptable, preserve the candidate and propose a correction for approval. Material quality cannot compensate for anatomical drift. Validate apparent rear/leading foot depth, pelvis, knees, feet, torso and gaze for coherent combat direction; document character-specific exceptions and preserve native staging. Do not infer exact 3D rotation from raster cues. Check identity, equipment, pose, materials and presentation separately; island structural approval remains independent. Preserve approved assets and verify pixel preservation before claiming it.
 
 ## Revision history
 - V1.0: Initial reusable authored baseline. Incorporates Hero H01/H01-C lesson: identity artwork must not dictate anatomy; independent proportion planning and validation are required. H01-C's 53–56% experimental head-share range is character-specific, not a universal standard.
@@ -91,3 +93,4 @@ Before approving a new character foundation or beginning component refinement, c
 - V1.3: Promote Character Texture Master V3 to primary material authority; preserve V2 historically. No anatomy or pose changes.
 
 - V1.4: Action-first development, optional neutral poses and encounter-driven orientation; default hero-left/boss-right staging. Existing anatomy and structural safeguards unchanged.
+- V1.5: Approved directional stance requirement and validation for grounded humanoid heroes; native staging exceptions and all existing safeguards retained.
