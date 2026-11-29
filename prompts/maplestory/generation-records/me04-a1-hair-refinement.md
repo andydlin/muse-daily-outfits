@@ -1,0 +1,21 @@
+# ME04-A1 — Mechanic localized hair refinement
+
+Preparation: 2026-11-29. User approved active reference set and authorized recording exact prompt before generation. Generation approval remains pending.
+
+## Inputs and scope
+- Foundation: ME03-A_Mechanic_Normalized.png; preserve original and all checkpoints. Prior review reported decoded RGB equivalence of uploaded Mechanic and foundation; not independently repeated here.
+- Image 1: ME04-A1_Target.png, 480 × 400, source crop (360,180,840,580), right/bottom exclusive, no resampling per prior preparation. Sole edit target; identity and geometry authority.
+- Image 2: ME04-A1_Material_V3.png, 478 × 146, source crop (30,597,508,743), right/bottom exclusive, no resampling per prior preparation. MSI-MASTER-002 brown Warrior hair detail, material only.
+- Approved comparison: ME04-A1_Active_References.png. No additional references. Manual attachment preferred. Crop details are carried forward from approved preparation, not newly verified in this documentation turn.
+- Baseline: Hero Generation Prompt V1.5; Hybrid Assembly V3. No reusable template change. Hair-only crown/front-lock material experiment; no face, equipment, geometry or other material changes. No island placement or scale changes.
+
+## Exact authored generation prompt
+
+Edit Image 1 only, the localized Mechanic hair target crop. Use Image 2, the cropped brown Warrior hair from Character Texture Master V3, strictly as a material reference.
+
+Refine only the purple hair surface on the crown and large sweeping front locks. Preserve the exact existing hairstyle silhouette, lock shapes, volume, layering, direction, purple coloration, hairline, camera, framing and lighting direction. Translate the material finish into fine, densely packed directional plush-like microfibers that follow each existing lock, with gentle surface softness and diffuse highlights. Reduce prominent separated strands and hard resin-like surface detailing while retaining dimensional sculpted forms and readable lock boundaries. Keep the refinement subtle and premium, not fuzzy, coarse yarn, flat felt, glossy plastic or realistic human hair.
+
+Do not copy the reference hairstyle, brown color, anatomy or composition. Preserve the headset, visor, eyes, facial contours, expression, skin, scarf, machinery, background and all other non-hair regions. Do not redesign, reposition, resize or add anything. Preserve the target crop framing and aspect ratio (480 × 400, 6:5). Return exactly one localized edited crop, without labels, borders or additional views.
+
+## Evaluation gate (after generation)
+Preserve raw output. Compare lock silhouette and landmarks against target before selective reassembly. Normalize without distortion only if feasible; reject unacceptable drift. Propose hair-only mask and selective reassembly for separate approval; verify zero changed pixels outside approved mask after assembly. No generation or reassembly performed in preparation. Backend prompt rewrites and reference delivery remain unverified.
