@@ -25,6 +25,22 @@ Maintain shared world scale. Standing hero calibration of 225 px is provisional.
 ## Map interpretation
 Interpret recognizable MapleStory maps as standalone themed floating islands rather than literal miniature reproductions of gameplay maps. Preserve their distinctive materials, colors, vegetation, architecture and atmosphere. Omit gameplay platforms, ropes, enclosing ceilings and other navigation structures unless they meaningfully contribute to the island's physical design and visual identity.
 
+## Default series composition (approved 2026-11-28)
+
+Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
+
+Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
+
+Do not regenerate existing approved artwork to enforce the new composition.
+
+Maintain independent artistic and structural validation, character-specific anatomy targets, measured placement, approved reference authority and explicit approval checkpoints.
+
+Standing anatomy calibration remains available for measurement without requiring a neutral character render.
+
+The production efficiency of consistent staging remains a hypothesis to be validated through use.
+
 ## Composition-aware foundation planning
 Before foundation generation, approve a lightweight composition-aware spatial blueprint on provisional V2B geometry: approximate posed hero and boss silhouettes, footing, combat lane and visible scenery zones. For large, mounted, mechanical or aerial assemblies, include full projected silhouettes, weapon, wing and tail clearance as relevant. Plan distinctive scenery where it remains readable around characters. Placeholders guide foundation generation but must not appear in the foundation; integrated bosses remain physically integrated. Environment-only islands need no character placeholders. This planning blueprint does not replace the later measured structural composite. Apply from Validation 04 onward; do not restart Validation 03.
 
