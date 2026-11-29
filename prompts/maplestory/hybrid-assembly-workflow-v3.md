@@ -18,6 +18,28 @@ Evaluate artistic quality and technical fidelity in a separate subsequent turn a
 
 This is the operational default, not a proven reliability fix. H05-C/T01 succeeded on its first execution turn after preparation was separated; H05-A and H05-B required repeated requests. The cause remains unverified. All artistic, structural, approval and preservation safeguards remain unchanged.
 
+## Action-first development and default staging (approved 2026-11-28)
+
+Develop heroes and bosses directly in class-specific or encounter-specific action poses.
+
+Neutral poses, turnaround sheets and comprehensive multi-angle libraries are not required production deliverables. Create additional poses or orientations only when they address a demonstrated artistic, anatomical or production need.
+
+Develop character identity, anatomy, materials, orientation and posing within the same character development cycle.
+
+Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
+
+Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
+
+Do not regenerate existing approved artwork to enforce the new composition.
+
+Maintain independent artistic and structural validation, character-specific anatomy targets, measured placement, approved reference authority and explicit approval checkpoints.
+
+Standing anatomy calibration remains available for measurement without requiring a neutral character render.
+
+The production efficiency of consistent staging remains a hypothesis to be validated through use.
+
 ## Preferred workflow
 For new hero generation, follow the [Hero Generation Prompt](hero-generation-prompt.md) and [Hero Style Guide](hero-style-guide-v0-1.md). Original character artwork controls identity only, not anatomy or pose by default. Approve independent miniature anatomy references and character-specific proportion targets before generation; validate anatomy before foundation approval or component refinement. Preserve already approved character anatomy during insertion. Record prompt revision and resolved inputs; disclose reusable prompt changes and obtain approval, commit and verify before adoption. No universal ratio is introduced.
 
