@@ -25,3 +25,11 @@ Maintain a complete unobstructed silhouette with generous surrounding negative s
 1254 × 1254 canvas. Uniform #F3E6DD background. No exterior shadows, ground plane, smoke or external combat effects.
 
 Generate exactly one image.
+
+## Execution and visual evaluation
+
+One candidate generated after explicit user authorization. Generation ID: 3bb39d93-be33-41b5-bf8f-a776c7281d58. Output file ID: file_00000000f49081fd9251c4d0b074f223. Intended active reference: ME01 alone; actual backend delivery and seed unverified.
+
+Visual comparison: strong improvement in right-facing chassis orientation, pilot gaze and asymmetric attack silhouette. Extended fist and retracted fist communicate directional combat; articulated joints and cockpit interaction are convincing visually. Purple hair, visor, headset, red scarf, black-and-gold chassis, blue core, twin exhausts and compact lower appendages remain recognizable. Some geometry and surface details are reconstructed, not pixel-identical; rear/occluded details and pilot anatomy cannot be fully validated. Heavy surface weathering and tight lateral framing remain. Apparent lateral margins approximately 1–2% per side by visual estimate; exact canvas, color, landmarks, physical scale, and grounding not measured. No external combat effects visible. No universal numerical targets established.
+
+Recommendation: preserve ME02 as leading action-pose artistic candidate pending explicit user approval; consider non-generative proportional framing normalization separately, only if needed and approved. Artistic approval distinct from structural validation. Two-step identity-to-action experiment promising in this single comparison, not proof of reference anchoring or a new universal workflow. No additional generation authorized by evaluation.
