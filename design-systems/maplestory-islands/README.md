@@ -50,6 +50,39 @@ The existing prompts remain in their current locations. A future Cubbies design 
 
 Use stable asset IDs and explicit version, status and scope. Distinguish exploratory results, candidates, scoped approvals, validated findings and canonical standards. Record provenance and unresolved validation rather than inferring approval.
 
+## Production roadmap (approved 2026-11-28)
+
+1. Island artistic direction — established.
+2. Structural production system — established, with existing provisional limits.
+3. Asset management infrastructure — established.
+4. Hero Design & Development — action-first identity, anatomy, materials, orientation and posing together.
+5. Boss Design & Development — encounter-specific action and native staging.
+6. Character integration — measured placement, lighting and localized assembly.
+7. Pilot island production — validate the combined workflow.
+8. Repeatable island production — validate across encounters.
+
+Develop heroes and bosses directly in class-specific or encounter-specific action poses.
+
+Neutral poses, turnaround sheets and comprehensive multi-angle libraries are not required production deliverables. Create additional poses or orientations only when they address a demonstrated artistic, anatomical or production need.
+
+Develop character identity, anatomy, materials, orientation and posing within the same character development cycle.
+
+Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
+
+Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
+
+Do not regenerate existing approved artwork to enforce the new composition.
+
+Maintain independent artistic and structural validation, character-specific anatomy targets, measured placement, approved reference authority and explicit approval checkpoints.
+
+Standing anatomy calibration remains available for measurement without requiring a neutral character render.
+
+The production efficiency of consistent staging remains a hypothesis to be validated through use.
+
+The development sequence below remains supporting design-system work, not a mandatory gate before pilot islands.
+
 ## Development sequence
 
 1. Establish this independent documentation workspace.
