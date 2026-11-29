@@ -1,7 +1,7 @@
 # MapleStory Islands — Hero Generation Prompt
 
 **Approved 2026-11-27 — Character Texture Master V3:** `MASTER_Island_Character_Texture_V3.jpeg` is the primary island character material authority only. Preserve V2 unchanged as a historical material reference. V3 demonstrates refined plush-like sculpted hair across Warrior, Ice/Lightning Mage and Mechanic, plus material construction details. It does not establish anatomy, pose, scale, composition or boss standards. Original JPEG SHA-256: `f7316b5711daa242da69ac29a6a6352762d64397f75cae820986eae51472bc46`. Project Sources and R2 registration pending.
-Version 1.3 — V3 material authority update 2026-11-27
+Version 1.4 — action-first development and default staging 2026-11-28
 
 ## Usage and version control
 Read the current [Hero Style Guide](hero-style-guide-v0-1.md), [Floating Islands](floating-islands.md), [Hybrid Assembly V3](hybrid-assembly-workflow-v3.md), [scale and camera](hero-boss-island-master-v1.md), [hero pairing](hero-pairing.md) and [shared materials](../shared/plush-materials.md). This is the editable, reusable authored prompt, not a recovered verbatim internal image-generator prompt. Canonical specifications and approved structural composites retain authority.
@@ -22,6 +22,28 @@ Evaluate artistic quality and technical fidelity in a separate subsequent turn a
 
 This is the operational default, not a proven reliability fix. H05-C/T01 succeeded on its first execution turn after preparation was separated; H05-A and H05-B required repeated requests. The cause remains unverified. All artistic, structural, approval and preservation safeguards remain unchanged.
 
+## Action-first development (approved 2026-11-28)
+
+Develop heroes and bosses directly in class-specific or encounter-specific action poses.
+
+Neutral poses, turnaround sheets and comprehensive multi-angle libraries are not required production deliverables. Create additional poses or orientations only when they address a demonstrated artistic, anatomical or production need.
+
+Develop character identity, anatomy, materials, orientation and posing within the same character development cycle.
+
+Place the hero on the viewer's left, generally facing right toward the opponent. Place the boss on the viewer's right, generally facing left toward the hero.
+
+Maintain variation through class-specific actions, body and head orientation, gaze, vertical positioning, environmental design and boss silhouettes.
+
+Exceptions require encounter-specific justification and approval. Preserve native staging for integrated, mounted, mechanical and aerial characters.
+
+Do not regenerate existing approved artwork to enforce the new composition.
+
+Maintain independent artistic and structural validation, character-specific anatomy targets, measured placement, approved reference authority and explicit approval checkpoints.
+
+Standing anatomy calibration remains available for measurement without requiring a neutral character render.
+
+The production efficiency of consistent staging remains a hypothesis to be validated through use.
+
 ## Inputs (resolve before generation)
 - Character/class and supplied identity artwork: [IDENTITY]
 - Approved miniature anatomy references: [ANATOMY REFERENCES]
@@ -39,7 +61,7 @@ Create one premium, photorealistic handcrafted miniature MapleStory playable cha
 
 **Preserve the character's identity. Reconstruct the character's anatomy in our artistic language.**
 
-Use [IDENTITY] strictly as a Character Identity Reference: preserve recognizable hairstyle and color, eye color, distinctive facial features, personality, costume, accessories, signature weapon and identifying design motifs. Do not inherit its head-to-body ratio, shoulder breadth, torso length, limb lengths, facial proportions, rendering style or pose by default. Pose is independently approved. Adapt costume and equipment to the miniature anatomy, not anatomy to the costume illustration.
+Use [IDENTITY] strictly as a Character Identity Reference: preserve recognizable hairstyle and color, eye color, distinctive facial features, personality, costume, accessories, signature weapon and identifying design motifs. Do not inherit its head-to-body ratio, shoulder breadth, torso length, limb lengths, facial proportions, rendering style or pose by default. Pose is independently approved. Develop directly in the approved class-specific action pose; do not require a neutral foundation. Default to a hero on the viewer's left facing generally right, unless an encounter-specific exception is approved. Adapt costume and equipment to the miniature anatomy, not anatomy to the costume illustration.
 
 Construct the character using [ANATOMY REFERENCES] and [TARGETS]. Prioritize independently approved head dominance, compact functional anatomy, shoulder relationship, torso and limb lengths, and hand/foot scale. Preserve character-specific variation. Do not impose a universal head ratio; distinguish crown-to-chin height, posed crown-to-foot height and extended equipment/hair silhouettes. Do not enlarge hair alone to satisfy a head ratio. Follow approved facial references for internal facial proportions while retaining identity.
 
@@ -67,3 +89,5 @@ Before approving a new character foundation or beginning component refinement, c
 - V1.2: Approved experimental preference for manual attachment in reference-sensitive generation; artistic prompt unchanged.
 
 - V1.3: Promote Character Texture Master V3 to primary material authority; preserve V2 historically. No anatomy or pose changes.
+
+- V1.4: Action-first development, optional neutral poses and encounter-driven orientation; default hero-left/boss-right staging. Existing anatomy and structural safeguards unchanged.
