@@ -16,13 +16,30 @@
     "reported_pilot_bytes": 160597663,
     "original_roundtrip_report_inspected": true,
     "read_only_report_inspected": false,
-    "library_objects": 7,
-    "library_bytes": 6085636,
-    "total_verified_objects": 11,
-    "total_verified_bytes": 166683299,
+    "library_objects": 8,
+    "library_bytes": 7986914,
+    "total_verified_objects": 12,
+    "total_verified_bytes": 168584577,
     "library_roundtrip_report_inspected": true,
     "pilot_preservation_verified_in_report": true,
-    "library_report_completed_at": "2026-11-28T18:57:16.275651+00:00"
+    "library_report_completed_at": "2026-11-28T18:57:16.275651+00:00",
+    "me03d": {
+      "status": "hero_v2_registered_other_entries_pending_approval",
+      "report": "ME03-D roundtrip-report.json inspected",
+      "new_objects": 4,
+      "new_bytes": 25237043,
+      "existing_registered_objects_preserved": true,
+      "reported_remote_objects": 15,
+      "reported_remote_bytes": 191920342,
+      "registered_new_ids": [
+        "MSI-HERO-007"
+      ],
+      "pending_registry_ids": [
+        "MSI-HERO-005",
+        "MSI-HERO-006",
+        "MSI-ARCHIVE-002"
+      ]
+    }
   },
   "assets": [
     {
@@ -225,6 +242,46 @@
       "production_authority": "reference_only",
       "usage": "Preferred encounter-ready Mage paired with Fighter V1; artistic approval only",
       "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match"
+    },
+    {
+      "id": "MSI-HERO-007",
+      "version": "V2",
+      "name": "Hero Artistic Master V2",
+      "filename": "Hero_Stance_Cleanup_Candidate.png",
+      "display_filename": "MASTER_Hero_Artistic_V2.png",
+      "object_key": "library/v1/heroes/MSI-HERO-007/Hero_Stance_Cleanup_Candidate.png",
+      "bytes": 1901278,
+      "sha256": "6a1205c68a4e7c038d7a4657c9d1b2d786722bfde7c21284acb61f74f6b0ad5f",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/png",
+      "artistic_status": "approved_master",
+      "production_authority": "hero_specific_artistic_reference",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match",
+      "source_package": "ME03-D_Preservation_Package.zip",
+      "source": "Approved cleaned Hero stance refinement, promoted 2026-11-29",
+      "checkpoint": "Hero_Stance_Cleanup_Candidate",
+      "parent_asset_id": "MSI-MASTER-005",
+      "technical_status": "provenance_pixel_equivalence_verified_structural_validation_and_island_integration_pending",
+      "usage": "Preferred active Hero-specific artistic master: identity, hair, expression, armor, cape, Doombringer and corrected right-facing stance. V1 remains preserved unchanged. Softened exterior ground shadow remains an artistic limitation; no universal angles, anatomy, physical scale or structural authority.",
+      "provenance": {
+        "direct_local_source_filename": "MASTER_Hero_Artistic_V1.png",
+        "direct_local_source_sha256": "13f4103b73c84897bddbdba6c68708dc9f419cc2162d0c345c95a97b8a663279",
+        "registered_source_sha256": "9bb58a7509f527ee89aa96d96637de7fa47337d736c3464f7ccd8334ee8d7c0d",
+        "registered_binary_used_directly": false,
+        "decoded_pixel_equivalence": "Exact RGBA comparison and independent macOS ImageIO decoding after fresh R2 retrieval: zero changed pixels; RGB versus opaque RGBA encoding.",
+        "intermediate_checkpoints": [
+          "Hero_Stance_Target.png",
+          "same_as_first_crop_but_with_corrected_stance_a_d.png",
+          "Hero_Stance_Composite_Preview.png",
+          "Hero_Stance_Composite_Mask.png",
+          "Hero_Stance_Cleanup_Mask.png"
+        ],
+        "generation_record": "prompts/maplestory/generation-records/hero-stance-refinement-preparation.md",
+        "outside_mask_preservation": "Previously reported; not independently reproduced by transfer."
+      }
     }
   ],
   "pending_inventory": [
