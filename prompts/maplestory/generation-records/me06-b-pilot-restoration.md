@@ -106,3 +106,24 @@ Preserve the exact target crop framing and aspect ratio (445 × 350, 89:70). Ret
 ## ME06-C9 approval and ME06-C10 preparation
 User approved ME06-C9_Chassis_Refined.png as preserved chassis-refined foundation. Independent RGB comparison against ME06-C7 confirms 1254 × 1254, 14070 changed pixels, zero outside ME06-C9_Chassis_Mask.png. SHA-256 ff8fa911db99e17424821e42b7c2ca05fe10dc7686edcfbb674d404d15f617df. Prior reported blend cap 78%; residual weathering accepted. Preserve all checkpoints.
 ME06-C10 proposed near-side screen-left fist restoration: ME06-C10_Fist_Target.png exact crop (210,630,610,980), 400 × 350, from ME06-C9. Reuse ME04-C5_Mechanical_V3.png and ME04-C5_Armor_V3.png (156 × 179 each) as primary mechanical material and supporting satin armor references. ME06-C10_Active_References.png visually inspected. Reduce embossed flexible segment patterns and excessive plate pitting; preserve rigid/flexible distinction, geometry, articulation, color, shading, gold collars and hardware. Far fist and feet excluded from this pass. Separate masks and transfer strengths pending. Reference approval and exact prompt recording pending. No generation, source edits or permanent standards changes. Island geometry guides not reapplied for localized material preparation.
+
+## ME06-C10 approved references and exact generation prompt
+User approved three-image reference set. Five canonical specifications refreshed. Active sheet visually inspected. Foundation ME06-C9_Chassis_Refined.png 1254 × 1254 SHA-256 ff8fa911db99e17424821e42b7c2ca05fe10dc7686edcfbb674d404d15f617df. Image 1 ME06-C10_Fist_Target.png 400 × 350 SHA-256 21dfe936d057993e75ff7abe0e9a0ae0c8460b8f55cbe9526580365daf997d85; exact RGB crop (210,630,610,980) verified. Image 2 ME04-C5_Mechanical_V3.png 156 × 179 SHA-256 b97fd21ee9820e250e8d868182830dacc2078ee2f5456a9e99a05529fc890562, primary mechanical material only. Image 3 ME04-C5_Armor_V3.png 156 × 179 SHA-256 7acdb67135b2efa1b20eb3797d8f5efc207f569009e79a63d32aaa241e52c887, supporting satin armor only. Active sheet ME06-C10_Active_References.png SHA-256 496762acae647d08661ef7ef356d334e4304e123bc411e0d2b115a28c385f234. One donor generation pending execution approval; backend delivery unverified. Independent rigid and flexible masks and transfer strengths pending separate reassembly approval; require zero changed pixels outside approved masks. Far fist and feet excluded. No generation, source edits or permanent standards changes. Island camera guides not reapplied for localized material-only step.
+
+### Exact prompt
+
+Edit Image 1 only, the localized screen-left foreground mechanical fist target crop from the approved ME06-C9 chassis-refined foundation. Use Image 2, Character Texture Master V3 mechanical assembly detail, as the primary reference for restrained dark segment finish and material separation. Use Image 3, Character Texture Master V3 satin armor detail, only as a supporting reference for rigid metallic plate finish.
+
+Refine only the existing rigid knuckle plates, dark finger segments and flexible finger joint surfaces. Reduce excessive scratches, pitting and pronounced embossed surface patterns.
+
+Give the rigid metallic plates a premium satin-matte finish with fine micrograin, controlled diffuse highlights and subtle intentional edge wear. Give the dark flexible segments a restrained rubber-like micrograin and softer highlights, without changing their construction or making rigid components look soft.
+
+Preserve the original coloration, dimensional shading, rounded curvature and lighting direction. Maintain distinct materials, convincing articulation and rugged handcrafted engineering. Cuteness must come from the approved compact rounded proportions, not plush machinery or mascot styling.
+
+Avoid glossy plastic, chrome, coarse textile fibers, decorative embossed patterns, excessive corrosion and featureless smoothing.
+
+Preserve the exact fist silhouette, finger count, articulation, plate shapes, seams, gaps, proportions, perspective and compact combat-ready resting pose. Preserve the gold wrist collars, rivets, circular fasteners, hydraulic connections, wrist housing, adjacent chassis, mechanical foot, background and every non-target region.
+
+Do not transfer donor geometry, colors, hardware or decorative motifs. Do not redesign, reposition, resize or add anything.
+
+Preserve the exact target crop framing and aspect ratio (400 × 350, 8:7). Return exactly one localized edited crop, without labels, borders or additional views.
