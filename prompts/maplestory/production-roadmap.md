@@ -1,12 +1,12 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Boss Artistic Master preparation (not started)**
+**Last updated: 2026-11-30 | Current milestone: Boss Artistic Master preparation (started)**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 ## Where we are now
 
-Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment is complete; ChatGPT image-tool refresh and new-image inspection remain pending independently.
+Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
 **Next action:** prepare the Boss Artistic Master development plan: inspect Zakum boss style master, original island boss crop and measurements, select the first boss and define its identity, core anatomy, extended silhouette, material and pose reference roles. Present the actual active reference sheet and resolved prompt for approval before generation. Boss selection and detailed plan are not yet approved.
 
@@ -20,7 +20,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
 | Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
-| Boss Artistic Master development | Next — preparation pending | Independent boss anatomy, materials, silhouette and pose standards |
+| Boss Artistic Master development | In preparation — selection pending | Independent boss anatomy, materials, silhouette and pose standards |
 | Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
@@ -54,6 +54,8 @@ See [artistic collection](hero-artistic-reference-collection-v1.md) for exact pr
 | Nov 30 | ME06-C11 approved as Mechanic V1; ME04-C7 alternate preserved. 270 px mounted assembly preference remains provisional. Far-side fist and foot micro-refinement deferred. |
 | Nov 30 | Both Mechanic originals registered in R2; reusable Keychain authentication working per Codex report; MCP snapshot deployed; live ChatGPT inventory independently confirmed at 13 images. |
 
+| Nov 30 | ChatGPT V0.3 image retrieval and visual inspection independently completed for MSI-HERO-007/008/009; boss preparation started, selection and generation remain unapproved. |
+
 ## Parallel infrastructure checklist
 
 - [x] Mechanic artistic approval and canonical documentation
@@ -62,7 +64,7 @@ See [artistic collection](hero-artistic-reference-collection-v1.md) for exact pr
 - [x] Prepared MCP snapshot: 13 registered images (reported by Codex)
 - [x] Deploy prepared MCP snapshot; authentication, categories, unknown IDs, integrity and regression passed per Codex deployment report
 - [x] Confirm ChatGPT inventory: 13 images, independently verified
-- [ ] Refresh ChatGPT V0.3 plugin metadata and start new conversation; retrieve and inspect Hero V2 and both Mechanic assets (current conversation retains old image-tool schema)
+- [x] ChatGPT V0.3 refreshed schema confirmed; MSI-HERO-007, MSI-HERO-008 and MSI-HERO-009 retrieved as actual PNG image content and visually inspected; server integrity verification passed for all three.
 
 Live MCP last checked 2026-11-30: 13 images (5 masters, 7 heroes, 1 hair), registry blob 85d820003b6c654716f11917c75adadf4d5d6c67. Reported deployment version 642ae198-6925-47df-9bca-a1ccde536cf9; existing endpoint and authentication unchanged. Codex reports all 17 physical R2 objects unchanged during deployment (distinct from registered inventory). Local deployment evidence files not inspected here. Registration commit [0aedafa](https://github.com/andydlin/muse-daily-outfits/commit/0aedafa15059944a25e76f20d054e35dbd792488). Reported R2 inventory: 14 registered objects (13 images, one archive). MCP is not a blocker for creative work; manually attach exact approved references as needed.
 
