@@ -60,3 +60,20 @@ Do not redesign, reposition, resize or add anything. Preserve the exact target c
 ## ME06-C5 approval and ME06-C6 preparation
 User approved ME06-C5_Hair_Refined.png as preserved hair-refined foundation. Independent RGB comparison against ME06-C3 confirms 1254 × 1254, 56507 changed pixels, zero outside ME06-C5_Hair_Mask.png. SHA-256 413a1d71f5c06173c9e3c9b42c4207cc339a334c1c8f26b5849d2e7ee8aac1be. Prior reported method: localized optical alignment and high-frequency transfer capped at 65%; artistic approval does not establish exact internal lock fidelity. Preserve all checkpoints.
 ME06-C6 proposed scarf restoration: ME06-C6_Scarf_Target.png exact crop (65,440,790,680), 725 × 240, from ME06-C5. Reuse ME04-C1_Material_V3.png (155 × 179) as primary textile reference and ME04-C1_Hero_V2.png (320 × 145) as supporting flowing fabric reference. Active sheet ME06-C6_Active_References.png. Attenuate embossed pattern; preserve red coloration, folds, silhouette, lighting and all non-scarf regions. Reference approval and exact prompt recording pending. No generation or permanent standards changes.
+
+## ME06-C6 approved references and exact generation prompt
+User approved three-image reference set. Five canonical specifications refreshed; active sheet visually inspected. Foundation ME06-C5_Hair_Refined.png SHA-256 413a1d71f5c06173c9e3c9b42c4207cc339a334c1c8f26b5849d2e7ee8aac1be. Image 1 ME06-C6_Scarf_Target.png 725 × 240 SHA-256 20d1b691483ab275b021f356d459af4e801606b1f960f39057f42997fc268960, exact RGB crop (65,440,790,680) verified. Image 2 ME04-C1_Material_V3.png 155 × 179 SHA-256 8842203a4c87f2b25f02a88c5d9764f71b9b047983684d5b80f3c0a2281d0058, primary textile only. Image 3 ME04-C1_Hero_V2.png 320 × 145 SHA-256 6177b204824608403b3e422fc814b383f32d1147aa6706326ec76158e0ea48d6, supporting flowing fabric only. Active sheet ME06-C6_Active_References.png SHA-256 d53d7783193943740c23b5fc68e8fe81a617812102b8a014ee1659ad15d44353. No generation or source edits; preserve all checkpoints. One donor generation pending execution approval. Backend reference delivery unverified. Subsequent selective reassembly requires separate approval and zero changed pixels outside approved scarf mask. No permanent standards changes. Island camera guides not reapplied for this localized material-only step.
+
+### Exact prompt
+
+Edit Image 1 only, the localized Mechanic scarf target crop from the approved ME06-C5 hair-refined foundation. Use Image 2, Character Texture Master V3, as the primary textile material reference. Use Image 3, Hero Artistic Master V2 cape detail, only as a supporting reference for dimensional flowing fabric and restrained surface finish.
+
+Refine only the existing red scarf material. Replace the pronounced embossed, maze-like surface pattern with fine, densely packed woven textile fibers appropriate to a premium photorealistic handcrafted miniature.
+
+Keep the weave subtle and directional, following the existing fabric curvature, with soft diffuse highlights and convincing textile thickness. Preserve the original red coloration, exact silhouette, flowing tails, fold geometry, overlap, tension, dimensional shading and lighting direction.
+
+Maintain readable fold depth and natural fabric movement. Avoid coarse yarn, excessive fuzz, raised decorative patterns, glossy plastic and flat featureless surfaces.
+
+Do not transfer the reference embroidery, gold trim, decorative motifs, cape geometry or coloration. Preserve the approved purple hair and microfiber finish, facial correction, eyes, visor, headset, costume, hands, cockpit, machinery, background and every non-scarf region.
+
+Do not redesign, reposition, resize or add anything. Preserve the exact target crop framing and aspect ratio (725 × 240, 145:48). Return exactly one localized edited crop, without labels, borders or additional views.
