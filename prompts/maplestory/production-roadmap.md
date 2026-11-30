@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B03-A2 localized pose preparation**
+**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B03-B production-scale review**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** review B03-A2 lower-body crop and mask; B03-A approved overall and preserved. Obtain explicit approval for one localized floating pose crop, then register and reassemble with zero outside-mask changes before production-scale review.
+**Next action:** review B03-B 1254 and actual uncropped 256 proxy previews; B03-A3 approved preferred floating combat pose. Decide whether material refinement is consequential; permanent registration pending.
 
 ## Roadmap
 
@@ -20,7 +20,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
 | Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
-| Boss Artistic Master development | B03-A approved overall — B03-A2 preparation | Independent boss anatomy, materials, silhouette and pose standards |
+| Boss Artistic Master development | B03-A3 approved — B03-B review | Independent boss anatomy, materials, silhouette and pose standards |
 | Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
@@ -58,6 +58,8 @@ See [artistic collection](hero-artistic-reference-collection-v1.md) for exact pr
 | Nov 30 | Crimson Balrog approved as first boss development subject; early production-scale review required after foundational anatomy approval and before extensive material refinement. No generation authorized. |
 
 | Nov 30 | B01-B approved; boss artistic principle documented in floating-islands.md; B02 provisional proxy preview completed, review pending. No universal scale or material lock. |
+
+| Nov 30 | B03-A3 approved preferred floating pose; B03-B non-generative proxy completed, review pending. No structural lock. |
 
 ## Parallel infrastructure checklist
 
