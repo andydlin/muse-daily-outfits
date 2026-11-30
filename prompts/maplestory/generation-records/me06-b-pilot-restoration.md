@@ -23,3 +23,11 @@ Return exactly one fully visible square character image on a uniform #F3E6DD bac
 
 ## Evaluation gate
 Compare pilot identity and materials against ME04-C7, mount proportions and seated construction against ME06-A, and coherent rightward orientation across pilot and machinery. Near/far perspective is a proposed visual cue, not a fixed angle. Check equipment, effect-free silhouette, canvas and background. No exact pixel preservation implied by directional generation. Any subsequent selective reassembly requires separate approval. Candidate B 1.33× remains provisional pending recalibration. No permanent standards changed. No generation during preparation.
+
+## ME06-B evaluation and ME06-C1 preparation
+
+ME06-B generated image ID 9f5cf50c-7632-4197-856a-082f7b09f7a6; raw PNG a_highly_detailed_3d_chibi_style_figurine_of_the_s.png, verified 1254 × 1254, SHA-256 1324a1288e1082e9f33cf31b8f963794ea3fb83d5668b9282a80d87cac4e84c0. User accepted overall geometry and orientation subject to correction of unintended third foot behind screen-left foreground foot. Pilot and materials require localized refinement: residual cheek markings, embossed scarf and fist patterns, scratches and hair finish. Preserve ME06-B, ME06-A and ME04-C7. User approved correction plan. Five canonical files refreshed. ME06-C1 single active target ME06-C1_Foot_Target.png, crop (300,880,670,1140), 370 × 260, inspected. No additional donor. Preparation only; execution pending approval of exact prompt and reference. After generation separately approve selective reassembly and verify zero changed pixels outside approved mask, exactly two feet, original intended foot geometry. No permanent standards changed.
+
+### Exact ME06-C1 prompt
+
+Edit only the localized ME06-C1 crop. Remove the unintended duplicate mechanical foot visible behind and to the screen-left of the large foreground foot, including its redundant exposed leg structure. Replace the removed silhouette with matching local background and reconstruct only any necessary occluded chassis edge. Preserve the large foreground foot exactly, including its gold collar, sole, seams, lighting and silhouette. Preserve the fist above it and all other hardware. Do not add any feet, limbs, shadows or equipment. Preserve framing and aspect ratio 370 × 260 (37:26). Return exactly one localized edited crop, no labels or borders.
