@@ -1,0 +1,438 @@
+{
+  "task": "ME08",
+  "started_at": "2026-11-30T16:14:57.777017+00:00",
+  "status": "passed_pending_GitHub_commit",
+  "registry_source_blob": "d4c5503b9a0567714f9f15717512a26b50f84a2a",
+  "bucket": "maplestory-islands-assets",
+  "uploads": [
+    {
+      "id": "MSI-HERO-008",
+      "object_key": "library/v1/heroes/MSI-HERO-008/ME06-C11_Fist_Refined.png",
+      "upload": "created",
+      "if_none_match": "*",
+      "independent_download": {
+        "object_key": "library/v1/heroes/MSI-HERO-008/ME06-C11_Fist_Refined.png",
+        "remote_sha256": "055addaa1ed15eab57c8535ccfe4f22b1c30b604634d5d93b494da776cfebf8f",
+        "remote_bytes": 1771654,
+        "content_length": 1771654,
+        "remote_content_type": "image/png",
+        "etag": "\"dafed650fdc32ecb27499aeb79587929\"",
+        "last_modified": "2026-11-30T16:15:06+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "status": "passed",
+      "exact_original_zip_bytes_match": true,
+      "independent_file_MIME": "image/png"
+    },
+    {
+      "id": "MSI-HERO-009",
+      "object_key": "library/v1/heroes/MSI-HERO-009/ME04-C7_Mechanic_Both_Fists.png",
+      "upload": "created",
+      "if_none_match": "*",
+      "independent_download": {
+        "object_key": "library/v1/heroes/MSI-HERO-009/ME04-C7_Mechanic_Both_Fists.png",
+        "remote_sha256": "bd5bbcb8f427e86c3446b20b4b8de9e2dbf7dfc340f096f4d9a8c640ea06702b",
+        "remote_bytes": 1020731,
+        "content_length": 1020731,
+        "remote_content_type": "image/png",
+        "etag": "\"5223498b0931c33fc17848e9e6891575\"",
+        "last_modified": "2026-11-30T16:15:07+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "status": "passed",
+      "exact_original_zip_bytes_match": true,
+      "independent_file_MIME": "image/png"
+    }
+  ],
+  "existing_objects": [
+    {
+      "id": "MSI-HERO-001",
+      "before": {
+        "object_key": "pilot/v0.1/heroes/ice-lightning-mage/f05/F05_background_candidate.png",
+        "remote_sha256": "782a46b503b99b643f4c575aecc52d8f02ebd9db5c462eb2b45a9608bc7e8d70",
+        "remote_bytes": 1339116,
+        "content_length": 1339116,
+        "remote_content_type": "image/png",
+        "etag": "\"54577f818a249e482a3b62302801d287\"",
+        "last_modified": "2026-11-27T09:39:26+00:00",
+        "metadata": {
+          "sha256": "782a46b503b99b643f4c575aecc52d8f02ebd9db5c462eb2b45a9608bc7e8d70"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "pilot/v0.1/heroes/ice-lightning-mage/f05/F05_background_candidate.png",
+        "remote_sha256": "782a46b503b99b643f4c575aecc52d8f02ebd9db5c462eb2b45a9608bc7e8d70",
+        "remote_bytes": 1339116,
+        "content_length": 1339116,
+        "remote_content_type": "image/png",
+        "etag": "\"54577f818a249e482a3b62302801d287\"",
+        "last_modified": "2026-11-27T09:39:26+00:00",
+        "metadata": {
+          "sha256": "782a46b503b99b643f4c575aecc52d8f02ebd9db5c462eb2b45a9608bc7e8d70"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-HAIR-001",
+      "before": {
+        "object_key": "pilot/v0.1/components/hair/f02-e4/F02-E4_reassembled.png",
+        "remote_sha256": "3252747c40d70c7077ae6ca25792375699432fb47abb29259b7f611823b08e97",
+        "remote_bytes": 2013918,
+        "content_length": 2013918,
+        "remote_content_type": "image/png",
+        "etag": "\"ccd1c9ff7be74c07ae833a7b0d44dfe2\"",
+        "last_modified": "2026-11-27T09:39:27+00:00",
+        "metadata": {
+          "sha256": "3252747c40d70c7077ae6ca25792375699432fb47abb29259b7f611823b08e97"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "pilot/v0.1/components/hair/f02-e4/F02-E4_reassembled.png",
+        "remote_sha256": "3252747c40d70c7077ae6ca25792375699432fb47abb29259b7f611823b08e97",
+        "remote_bytes": 2013918,
+        "content_length": 2013918,
+        "remote_content_type": "image/png",
+        "etag": "\"ccd1c9ff7be74c07ae833a7b0d44dfe2\"",
+        "last_modified": "2026-11-27T09:39:27+00:00",
+        "metadata": {
+          "sha256": "3252747c40d70c7077ae6ca25792375699432fb47abb29259b7f611823b08e97"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-MASTER-001",
+      "before": {
+        "object_key": "pilot/v0.1/masters/MASTER_Island_Character_Texture_V2.jpeg",
+        "remote_sha256": "d158d48d0d6f3b3e0ce28e4af49955bf2f403265a80884fc795cf348438bce49",
+        "remote_bytes": 519068,
+        "content_length": 519068,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"6241181ab158d26880d40ba1bdeac7fa\"",
+        "last_modified": "2026-11-27T09:39:25+00:00",
+        "metadata": {
+          "sha256": "d158d48d0d6f3b3e0ce28e4af49955bf2f403265a80884fc795cf348438bce49"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "pilot/v0.1/masters/MASTER_Island_Character_Texture_V2.jpeg",
+        "remote_sha256": "d158d48d0d6f3b3e0ce28e4af49955bf2f403265a80884fc795cf348438bce49",
+        "remote_bytes": 519068,
+        "content_length": 519068,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"6241181ab158d26880d40ba1bdeac7fa\"",
+        "last_modified": "2026-11-27T09:39:25+00:00",
+        "metadata": {
+          "sha256": "d158d48d0d6f3b3e0ce28e4af49955bf2f403265a80884fc795cf348438bce49"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-ARCHIVE-001",
+      "before": {
+        "object_key": "pilot/v0.1/archives/Hero_Development_01_Archive.zip",
+        "remote_sha256": "6745ed3c9b87e15ecdf730be3ae1986904a4cfc1fb0ee7b3a7636e0ff3f077c5",
+        "remote_bytes": 156725561,
+        "content_length": 156725561,
+        "remote_content_type": "application/zip",
+        "etag": "\"a0846837a6588490bdfa16a976811fcf\"",
+        "last_modified": "2026-11-27T09:39:38+00:00",
+        "metadata": {
+          "sha256": "6745ed3c9b87e15ecdf730be3ae1986904a4cfc1fb0ee7b3a7636e0ff3f077c5"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "pilot/v0.1/archives/Hero_Development_01_Archive.zip",
+        "remote_sha256": "6745ed3c9b87e15ecdf730be3ae1986904a4cfc1fb0ee7b3a7636e0ff3f077c5",
+        "remote_bytes": 156725561,
+        "content_length": 156725561,
+        "remote_content_type": "application/zip",
+        "etag": "\"a0846837a6588490bdfa16a976811fcf\"",
+        "last_modified": "2026-11-27T09:39:38+00:00",
+        "metadata": {
+          "sha256": "6745ed3c9b87e15ecdf730be3ae1986904a4cfc1fb0ee7b3a7636e0ff3f077c5"
+        },
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-MASTER-002",
+      "before": {
+        "object_key": "library/v1/masters/MSI-MASTER-002/MASTER_Island_Character_Texture_V3.jpeg",
+        "remote_sha256": "f7316b5711daa242da69ac29a6a6352762d64397f75cae820986eae51472bc46",
+        "remote_bytes": 553782,
+        "content_length": 553782,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"62350ddf68a233521bac42bab1b48e96\"",
+        "last_modified": "2026-11-28T18:57:08+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/masters/MSI-MASTER-002/MASTER_Island_Character_Texture_V3.jpeg",
+        "remote_sha256": "f7316b5711daa242da69ac29a6a6352762d64397f75cae820986eae51472bc46",
+        "remote_bytes": 553782,
+        "content_length": 553782,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"62350ddf68a233521bac42bab1b48e96\"",
+        "last_modified": "2026-11-28T18:57:08+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-MASTER-003",
+      "before": {
+        "object_key": "library/v1/masters/MSI-MASTER-003/MASTER_Island_Composition_V1%282%29.jpeg",
+        "remote_sha256": "6d6e2f1d34d4005e93c141c2c9eb7a4c266fde25898aa192d75e27109f49f269",
+        "remote_bytes": 357872,
+        "content_length": 357872,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"cff478b2b08425117c2b87a04c5c9368\"",
+        "last_modified": "2026-11-28T18:57:09+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/masters/MSI-MASTER-003/MASTER_Island_Composition_V1%282%29.jpeg",
+        "remote_sha256": "6d6e2f1d34d4005e93c141c2c9eb7a4c266fde25898aa192d75e27109f49f269",
+        "remote_bytes": 357872,
+        "content_length": 357872,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"cff478b2b08425117c2b87a04c5c9368\"",
+        "last_modified": "2026-11-28T18:57:09+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-MASTER-004",
+      "before": {
+        "object_key": "library/v1/masters/MSI-MASTER-004/MASTER_Island_Boss_Style_V1_Zakum.jpeg",
+        "remote_sha256": "b56c12a4c125943911be8817e49ffef99884d848a2d78e8d006a3eeb3c02e8a9",
+        "remote_bytes": 542052,
+        "content_length": 542052,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"76fe50adf32c296c9d5abd598554fdb8\"",
+        "last_modified": "2026-11-28T18:57:09+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/masters/MSI-MASTER-004/MASTER_Island_Boss_Style_V1_Zakum.jpeg",
+        "remote_sha256": "b56c12a4c125943911be8817e49ffef99884d848a2d78e8d006a3eeb3c02e8a9",
+        "remote_bytes": 542052,
+        "content_length": 542052,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"76fe50adf32c296c9d5abd598554fdb8\"",
+        "last_modified": "2026-11-28T18:57:09+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-MASTER-005",
+      "before": {
+        "object_key": "library/v1/masters/MSI-MASTER-005/MASTER_Hero_Artistic_V1.png",
+        "remote_sha256": "9bb58a7509f527ee89aa96d96637de7fa47337d736c3464f7ccd8334ee8d7c0d",
+        "remote_bytes": 1915321,
+        "content_length": 1915321,
+        "remote_content_type": "image/png",
+        "etag": "\"8c01ffcd252358ff3b4b27ba46144156\"",
+        "last_modified": "2026-11-28T18:57:10+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/masters/MSI-MASTER-005/MASTER_Hero_Artistic_V1.png",
+        "remote_sha256": "9bb58a7509f527ee89aa96d96637de7fa47337d736c3464f7ccd8334ee8d7c0d",
+        "remote_bytes": 1915321,
+        "content_length": 1915321,
+        "remote_content_type": "image/png",
+        "etag": "\"8c01ffcd252358ff3b4b27ba46144156\"",
+        "last_modified": "2026-11-28T18:57:10+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-HERO-002",
+      "before": {
+        "object_key": "library/v1/heroes/MSI-HERO-002/REF_Hero_Artistic_Fighter_V1.jpeg",
+        "remote_sha256": "85e88a6c643588aad37a67804f6576e6efd2db0ddbd10c98a2583c57ba3483e3",
+        "remote_bytes": 340842,
+        "content_length": 340842,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"61d306ce517e84d8e4978c8dc4512606\"",
+        "last_modified": "2026-11-28T18:57:11+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/heroes/MSI-HERO-002/REF_Hero_Artistic_Fighter_V1.jpeg",
+        "remote_sha256": "85e88a6c643588aad37a67804f6576e6efd2db0ddbd10c98a2583c57ba3483e3",
+        "remote_bytes": 340842,
+        "content_length": 340842,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"61d306ce517e84d8e4978c8dc4512606\"",
+        "last_modified": "2026-11-28T18:57:11+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-HERO-003",
+      "before": {
+        "object_key": "library/v1/heroes/MSI-HERO-003/REF_Hero_Artistic_Mage_V1.jpeg",
+        "remote_sha256": "9062a7de9ff0c50246e2433c978940bb381edfeb8f7b6b200fe2342cade6a970",
+        "remote_bytes": 405302,
+        "content_length": 405302,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"a39624d6b4aa7a75dc36a825627dca35\"",
+        "last_modified": "2026-11-28T18:57:11+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/heroes/MSI-HERO-003/REF_Hero_Artistic_Mage_V1.jpeg",
+        "remote_sha256": "9062a7de9ff0c50246e2433c978940bb381edfeb8f7b6b200fe2342cade6a970",
+        "remote_bytes": 405302,
+        "content_length": 405302,
+        "remote_content_type": "image/jpeg",
+        "etag": "\"a39624d6b4aa7a75dc36a825627dca35\"",
+        "last_modified": "2026-11-28T18:57:11+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-HERO-004",
+      "before": {
+        "object_key": "library/v1/heroes/MSI-HERO-004/M05B_candidate.png",
+        "remote_sha256": "9d5399261444fd6cf23d5834a7c1335858158c727f4611abe62c42fb39addb07",
+        "remote_bytes": 1970465,
+        "content_length": 1970465,
+        "remote_content_type": "image/png",
+        "etag": "\"6daa36d6e11bc25d3f8c83b6d111a752\"",
+        "last_modified": "2026-11-28T18:57:12+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/heroes/MSI-HERO-004/M05B_candidate.png",
+        "remote_sha256": "9d5399261444fd6cf23d5834a7c1335858158c727f4611abe62c42fb39addb07",
+        "remote_bytes": 1970465,
+        "content_length": 1970465,
+        "remote_content_type": "image/png",
+        "etag": "\"6daa36d6e11bc25d3f8c83b6d111a752\"",
+        "last_modified": "2026-11-28T18:57:12+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    },
+    {
+      "id": "MSI-HERO-007",
+      "before": {
+        "object_key": "library/v1/heroes/MSI-HERO-007/Hero_Stance_Cleanup_Candidate.png",
+        "remote_sha256": "6a1205c68a4e7c038d7a4657c9d1b2d786722bfde7c21284acb61f74f6b0ad5f",
+        "remote_bytes": 1901278,
+        "content_length": 1901278,
+        "remote_content_type": "image/png",
+        "etag": "\"3000d4f53ac72c0c24bd1d6dc478c5b8\"",
+        "last_modified": "2026-11-29T08:51:20+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "after": {
+        "object_key": "library/v1/heroes/MSI-HERO-007/Hero_Stance_Cleanup_Candidate.png",
+        "remote_sha256": "6a1205c68a4e7c038d7a4657c9d1b2d786722bfde7c21284acb61f74f6b0ad5f",
+        "remote_bytes": 1901278,
+        "content_length": 1901278,
+        "remote_content_type": "image/png",
+        "etag": "\"3000d4f53ac72c0c24bd1d6dc478c5b8\"",
+        "last_modified": "2026-11-29T08:51:20+00:00",
+        "metadata": {},
+        "storage_class": "STANDARD",
+        "http_status": 200,
+        "passed": true
+      },
+      "preserved": true
+    }
+  ],
+  "registry_updated": false,
+  "collection_updated": false,
+  "mcp_deployed": false,
+  "authentication": "macOS_Keychain",
+  "credential_values_logged": false,
+  "all_existing_preserved": true,
+  "completed_at": "2026-11-30T16:15:17.477348+00:00"
+}

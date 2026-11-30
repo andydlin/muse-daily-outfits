@@ -16,10 +16,10 @@
     "reported_pilot_bytes": 160597663,
     "original_roundtrip_report_inspected": true,
     "read_only_report_inspected": false,
-    "library_objects": 8,
-    "library_bytes": 7986914,
-    "total_verified_objects": 12,
-    "total_verified_bytes": 168584577,
+    "library_objects": 10,
+    "library_bytes": 10779299,
+    "total_verified_objects": 14,
+    "total_verified_bytes": 171376962,
     "library_roundtrip_report_inspected": true,
     "pilot_preservation_verified_in_report": true,
     "library_report_completed_at": "2026-11-28T18:57:16.275651+00:00",
@@ -39,6 +39,13 @@
         "MSI-HERO-006",
         "MSI-ARCHIVE-002"
       ]
+    },
+    "me08": {
+      "status": "codex_independent_roundtrip_verified",
+      "new_objects": 2,
+      "new_bytes": 2792385,
+      "report": "validation/me08-roundtrip-report.json",
+      "all_existing_registered_objects_preserved": true
     }
   },
   "assets": [
@@ -281,6 +288,62 @@
         ],
         "generation_record": "prompts/maplestory/generation-records/hero-stance-refinement-preparation.md",
         "outside_mask_preservation": "Previously reported; not independently reproduced by transfer."
+      }
+    },
+    {
+      "filename": "ME06-C11_Fist_Refined.png",
+      "bytes": 1771654,
+      "sha256": "055addaa1ed15eab57c8535ccfe4f22b1c30b604634d5d93b494da776cfebf8f",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/png",
+      "role": "primary Mechanic Artistic Master V1",
+      "id": "MSI-HERO-008",
+      "version": "V1",
+      "name": "Mechanic Artistic Master V1",
+      "checkpoint": "ME06-C11",
+      "object_key": "library/v1/heroes/MSI-HERO-008/ME06-C11_Fist_Refined.png",
+      "source_package": "1-ME08_Registration_Handoff.zip",
+      "source": "User-approved ME08 registration handoff, 2026-11-30",
+      "artistic_status": "approved_master",
+      "production_authority": "mechanic_specific_artistic_reference",
+      "technical_status": "structural_validation_and_island_integration_pending",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match",
+      "usage": "Primary Mechanic-specific artistic master: pilot identity, compact rounded mount anatomy, seated right-facing combat-ready pose, material treatment and effect-free staging. Preserve native background and all checkpoints. No universal geometry, camera or scale authority. Provisional assembly height remains provisional.",
+      "provenance": {
+        "generation_record": "prompts/maplestory/generation-records/me06-b-pilot-restoration.md",
+        "registration": "ME08",
+        "original_bytes_preserved": true
+      }
+    },
+    {
+      "filename": "ME04-C7_Mechanic_Both_Fists.png",
+      "bytes": 1020731,
+      "sha256": "bd5bbcb8f427e86c3446b20b4b8de9e2dbf7dfc340f096f4d9a8c640ea06702b",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "content_type": "image/png",
+      "role": "alternate punching variant",
+      "id": "MSI-HERO-009",
+      "version": "V1",
+      "name": "Mechanic alternate punching variant",
+      "checkpoint": "ME04-C7",
+      "object_key": "library/v1/heroes/MSI-HERO-009/ME04-C7_Mechanic_Both_Fists.png",
+      "source_package": "1-ME08_Registration_Handoff.zip",
+      "source": "User-approved ME08 registration handoff, 2026-11-30",
+      "artistic_status": "approved_reference",
+      "production_authority": "mechanic_specific_artistic_reference",
+      "technical_status": "structural_validation_and_island_integration_pending",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match",
+      "usage": "Alternate Mechanic punching pose; preserves its native staging and character-specific identity. Preserve native background and all checkpoints. No universal geometry, camera or scale authority. Provisional assembly height remains provisional.",
+      "provenance": {
+        "generation_record": "prompts/maplestory/generation-records/me06-b-pilot-restoration.md",
+        "registration": "ME08",
+        "original_bytes_preserved": true
       }
     }
   ],
