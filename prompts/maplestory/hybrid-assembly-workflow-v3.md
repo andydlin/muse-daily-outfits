@@ -18,6 +18,8 @@ Evaluate artistic quality and technical fidelity in a separate subsequent turn a
 
 This is the operational default, not a proven reliability fix. H05-C/T01 succeeded on its first execution turn after preparation was separated; H05-A and H05-B required repeated requests. The cause remains unverified. All artistic, structural, approval and preservation safeguards remain unchanged.
 
+**Reference delivery packaging (approved 2026-11-30):** For standalone character development, provide individually downloadable active reference images with step and role identifiers (e.g. B01_R01_...), alongside the combined active reference sheet for review. Prefer manual attachment of the individual approved images for execution; the combined sheet need not be attached as an extra image. Preserve original resolution and bytes where possible; explicitly identify crops or other derivatives. Integrated assembly may use combined sheets where spatial relationships matter; localized refinement uses the preserved foundation and targeted references. This is a packaging and delivery preference, not proof of superior fidelity or verified backend delivery. Reference count remains task-specific.
+
 ## Action-first development and default staging (approved 2026-11-28)
 
 Develop heroes and bosses directly in class-specific or encounter-specific action poses.
