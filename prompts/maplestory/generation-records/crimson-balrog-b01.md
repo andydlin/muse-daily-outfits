@@ -20,3 +20,7 @@ Create one standalone full-body photorealistic handcrafted miniature of classic 
 ## Review gate
 
 After B01 anatomy approval, perform non-generative provisional encounter placement and actual uncropped 1254 and 256 canvas review before extensive material refinement. Preserve all existing masters and checkpoints. Reference sheet records intended inputs, not verified backend delivery.
+
+## B01-B approval and B02 review
+
+2026-11-30: B01 preserved; B01-B approved as foundational artistic anatomy checkpoint. Chibi calibration favors rounded exaggerated head, chunky hands and simplified anatomy while preserving compact wings and identity. Materials and combat orientation remain open. B02 non-generative proxy preview uses Hero V2 posed silhouette 225 px and boss extended silhouette 320 px (experimental), V2B empty guide, approximate raster masks and placement. Actual uncropped 256 preview reviewed; identity and compact wings read clearly; frontal orientation remains the main concern. No structural or final background approval; no R2 registration yet.
