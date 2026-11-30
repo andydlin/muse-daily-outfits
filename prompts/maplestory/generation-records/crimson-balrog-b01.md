@@ -24,3 +24,7 @@ After B01 anatomy approval, perform non-generative provisional encounter placeme
 ## B01-B approval and B02 review
 
 2026-11-30: B01 preserved; B01-B approved as foundational artistic anatomy checkpoint. Chibi calibration favors rounded exaggerated head, chunky hands and simplified anatomy while preserving compact wings and identity. Materials and combat orientation remain open. B02 non-generative proxy preview uses Hero V2 posed silhouette 225 px and boss extended silhouette 320 px (experimental), V2B empty guide, approximate raster masks and placement. Actual uncropped 256 preview reviewed; identity and compact wings read clearly; frontal orientation remains the main concern. No structural or final background approval; no R2 registration yet.
+
+## B03-A proposed directional pose
+
+Preserve B01-B as primary identity, anatomy and material foundation. Rotate head, gaze, torso and pelvis coherently toward screen-left in a three-quarter airborne combat pose. Retain chunky fists, compact wings, skull armor on its anatomical shoulder, horns, expression and cloven hooves. No material redesign, effects or environment. One candidate only after explicit approval. Proposed active references: B01-B and classic sprite; sprite governs direction and identity only, not wing dimensions. No fixed angle or scale lock.
