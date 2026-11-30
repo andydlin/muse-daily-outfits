@@ -16,10 +16,10 @@
     "reported_pilot_bytes": 160597663,
     "original_roundtrip_report_inspected": true,
     "read_only_report_inspected": false,
-    "library_objects": 10,
-    "library_bytes": 10779299,
-    "total_verified_objects": 14,
-    "total_verified_bytes": 171376962,
+    "library_objects": 12,
+    "library_bytes": 14783645,
+    "total_verified_objects": 16,
+    "total_verified_bytes": 175381308,
     "library_roundtrip_report_inspected": true,
     "pilot_preservation_verified_in_report": true,
     "library_report_completed_at": "2026-11-28T18:57:16.275651+00:00",
@@ -46,6 +46,14 @@
       "new_bytes": 2792385,
       "report": "validation/me08-roundtrip-report.json",
       "all_existing_registered_objects_preserved": true
+    },
+    "b04": {
+      "status": "independent_original_byte_roundtrip_verified",
+      "new_objects": 2,
+      "new_bytes": 4004346,
+      "report": "validation/b04-roundtrip-report.json",
+      "all_existing_objects_preserved": true,
+      "existing_objects_verified": 17
     }
   },
   "assets": [
@@ -343,6 +351,66 @@
       "provenance": {
         "generation_record": "prompts/maplestory/generation-records/me06-b-pilot-restoration.md",
         "registration": "ME08",
+        "original_bytes_preserved": true
+      }
+    },
+    {
+      "filename": "B03A_R01_Crimson_Balrog_B01B.png",
+      "role": "foundational anatomy",
+      "sha256": "f32ffe3c1eeb280bc1cc2e40de29f4d150702bc5562c7f28246edea144bc95dd",
+      "bytes": 2150019,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "id": "MSI-BOSS-001",
+      "version": "V1",
+      "name": "Crimson Balrog Foundational Artistic Master V1",
+      "checkpoint": "B01-B",
+      "content_type": "image/png",
+      "object_key": "library/v1/bosses/MSI-BOSS-001/B03A_R01_Crimson_Balrog_B01B.png",
+      "source_package": "B04_Crimson_Balrog_Registration.zip",
+      "source": "Approved Crimson Balrog artistic development; B04 original prepared PNG handoff, 2026-11-30",
+      "artistic_status": "approved_master",
+      "technical_status": "artistic_scale_review_approved_structural_integration_and_background_normalization_pending",
+      "production_authority": "crimson_balrog_specific_artistic_reference",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match",
+      "usage": "Foundational Crimson Balrog identity, anatomy and personality artistic master; compact wings and collectible craftsmanship. Preserve exact prepared original bytes, native backgrounds and all earlier checkpoints. Zakum MSI-MASTER-004 remains boss craftsmanship authority; no universal anatomy, camera, geometry or scale lock. 225 px hero / 320 px boss proxy remains experimental. Final background normalization and structural integration are separate.",
+      "provenance": {
+        "generation_record": "prompts/maplestory/generation-records/crimson-balrog-b01.md",
+        "collection": "prompts/maplestory/boss-artistic-reference-collection-v1.md",
+        "registration": "B04",
+        "prepared_reference_copy": "Previously renamed B01-B reference copy; earlier generation binary mapping not independently reconciled",
+        "original_bytes_preserved": true
+      }
+    },
+    {
+      "filename": "B03A3_Composite.png",
+      "role": "floating combat pose",
+      "sha256": "dd6babadf4d52c96854e5218e9735b0bdf7bcb23b9df458537baadadadd74994",
+      "bytes": 1854327,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "id": "MSI-BOSS-002",
+      "version": "V1",
+      "name": "Crimson Balrog Floating Combat Artistic Master V1",
+      "checkpoint": "B03-A3",
+      "content_type": "image/png",
+      "object_key": "library/v1/bosses/MSI-BOSS-002/B03A3_Composite.png",
+      "source_package": "B04_Crimson_Balrog_Registration.zip",
+      "source": "Approved Crimson Balrog artistic development; B04 original prepared PNG handoff, 2026-11-30",
+      "artistic_status": "approved_master",
+      "technical_status": "artistic_scale_review_approved_structural_integration_and_background_normalization_pending",
+      "production_authority": "crimson_balrog_specific_artistic_reference",
+      "transfer_verification": "codex_roundtrip_report_inspected_sha256_size_and_content_type_match",
+      "usage": "Preferred Crimson Balrog floating left-facing combat pose master; preserves compact anatomy, recognizable identity and native airborne staging. Preserve exact prepared original bytes, native backgrounds and all earlier checkpoints. Zakum MSI-MASTER-004 remains boss craftsmanship authority; no universal anatomy, camera, geometry or scale lock. 225 px hero / 320 px boss proxy remains experimental. Final background normalization and structural integration are separate.",
+      "provenance": {
+        "generation_record": "prompts/maplestory/generation-records/crimson-balrog-b01.md",
+        "collection": "prompts/maplestory/boss-artistic-reference-collection-v1.md",
+        "registration": "B04",
+        "prepared_reference_copy": "Approved B03-A3 composite; earlier outside-mask preservation reported, not independently repeated during registration",
         "original_bytes_preserved": true
       }
     }
