@@ -1,6 +1,6 @@
 # Crimson Balrog B01 — Foundational anatomy
 
-Status: proposed, awaiting explicit generation approval. No generation performed.
+Status: artistic development complete; B04 registration prepared, pending execution. Earlier proposals below are historical.
 
 Active sheet: B01_active_reference_sheet.png (conversation artifact; not stored in GitHub). R01 is a screenshot crop, not native sprite bytes. R02 is full marketing artwork, central boss only is authoritative. R03 MSI-MASTER-004 and R04 MSI-MASTER-002 are unchanged masters. No universal geometry or ratios approved.
 
@@ -38,3 +38,7 @@ Resolved prompt: Edit only the supplied lower-body crop R01, using R02 solely fo
 ## B03-A3 approval and B03-B production-scale review
 
 2026-11-30: User approved B03-A3 as preferred floating combat pose checkpoint; preserve B01-B and B03-A. B03A3_Composite.png SHA-256 dd6babadf4d52c96854e5218e9735b0bdf7bcb23b9df458537baadadadd74994. Prior reassembly reported zero outside-mask changes. B03-B non-generative proxy retains B02 hero and left-side pixels, restores right-side V2B empty guide, uses approximate color-derived boss mask, projected bounding box 307 × 320 px at (712,432), uncropped 1254 and 256 previews. Boss reads as floating and left-facing, compact silhouette and identity readable; microscopic texture not a priority. Review pending; no final structural, material or scale lock; R2 registration pending.
+
+## Final artistic approval and B04
+
+User approved B03-B and concluded artistic development 2026-11-30. B01-B foundational artistic master and B03-A3 preferred floating combat pose master; microscopic refinement deferred. Preserve all checkpoints. Exact prepared PNG metadata and registration handoff in [Boss Artistic Reference Collection V1](../boss-artistic-reference-collection-v1.md). No R2 upload or MCP deployment yet.
