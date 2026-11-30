@@ -1,14 +1,14 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B04 registration prepared**
+**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B04 registered and MCP deployed; client refresh pending**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 ## Where we are now
 
-Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
+Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** execute B04 permanent registration from the prepared two-PNG archive; verify independent roundtrip and refresh MCP before marking registration complete. See [boss artistic collection](boss-artistic-reference-collection-v1.md).
+**Next action:** refresh the existing ChatGPT V0.3 tool metadata and retrieve MSI-BOSS-001 and MSI-BOSS-002 individually for visual inspection. B04 permanent R2 registration, independent original-byte roundtrip and live MCP deployment/regression verification are complete. See [boss artistic collection](boss-artistic-reference-collection-v1.md).
 
 ## Roadmap
 
@@ -20,8 +20,8 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
 | Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
-| Boss Artistic Master development | Crimson Balrog artistically complete; registration pending | Independent boss anatomy, materials, silhouette and pose standards |
-| Crimson Balrog B04 registration | Prepared | R2 registration, roundtrip, MCP refresh and retrieval verification |
+| Boss Artistic Master development | Crimson Balrog artistically complete; registered | Independent boss anatomy, materials, silhouette and pose standards |
+| Crimson Balrog B04 registration | Registered; MCP deployed and integrity verified | ChatGPT tool metadata refresh and individual boss visual inspection |
 | Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
@@ -40,10 +40,12 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Hero V2 | MSI-HERO-007 | Preferred active Hero-specific master |
 | Mechanic V1 / ME06-C11 | MSI-HERO-008 | Primary seated combat-ready mount |
 | Mechanic ME04-C7 | MSI-HERO-009 | Alternate punching variant |
+| Crimson Balrog B01-B | MSI-BOSS-001 | Foundational anatomy and personality artistic master |
+| Crimson Balrog B03-A3 | MSI-BOSS-002 | Preferred floating combat pose artistic master |
 
 See [artistic collection](hero-artistic-reference-collection-v1.md) for exact provenance and limitations. This is a selected active/reference inventory, not the full R2 registry.
 
-Crimson Balrog B01-B and B03-A3 are approved; IDs pending. See [boss artistic collection](boss-artistic-reference-collection-v1.md).
+Crimson Balrog B01-B and B03-A3 are registered as MSI-BOSS-001 and MSI-BOSS-002; exact original-byte roundtrip and live MCP retrieval/integrity verified. See [boss artistic collection](boss-artistic-reference-collection-v1.md).
 
 ## Latest decisions
 
@@ -76,7 +78,7 @@ Crimson Balrog B01-B and B03-A3 are approved; IDs pending. See [boss artistic co
 - [x] Confirm ChatGPT inventory: 13 images, independently verified
 - [x] ChatGPT V0.3 refreshed schema confirmed; MSI-HERO-007, MSI-HERO-008 and MSI-HERO-009 retrieved as actual PNG image content and visually inspected; server integrity verification passed for all three.
 
-Live MCP last checked 2026-11-30: 13 images (5 masters, 7 heroes, 1 hair), registry blob 85d820003b6c654716f11917c75adadf4d5d6c67. Reported deployment version 642ae198-6925-47df-9bca-a1ccde536cf9; existing endpoint and authentication unchanged. Codex reports all 17 physical R2 objects unchanged during deployment (distinct from registered inventory). Local deployment evidence files not inspected here. Registration commit [0aedafa](https://github.com/andydlin/muse-daily-outfits/commit/0aedafa15059944a25e76f20d054e35dbd792488). Reported R2 inventory: 14 registered objects (13 images, one archive). MCP is not a blocker for creative work; manually attach exact approved references as needed.
+Live MCP verified by Codex on 2026-11-30 after B04: 15 images (5 masters, 7 heroes, 1 hair, 2 bosses), registry blob 234ae9d7d4ccd020f233cc948051af9c95468ced. Deployment version 830d6dc6-f521-4086-bee0-89fdeef0eb64; existing endpoint and authentication unchanged. All 17 preceding physical objects passed full SHA-256 preservation checks during registration; all 19 physical objects remained unchanged during deployment (distinct from registered inventory). Registration commit [3483628](https://github.com/andydlin/muse-daily-outfits/commit/3483628684fb66413edaceecaae18a651290e191). R2 inventory: 16 registered objects (15 images, one archive), plus three preserved pending/unregistered objects. See [B04 verification report](../../design-systems/maplestory-islands/validation/b04-deployment-verification.json). Refreshed ChatGPT boss visual inspection remains pending; prior Hero/Mechanic visual checks above remain preserved historical evidence. MCP is not a blocker for creative work; manually attach exact approved references as needed.
 
 ## Preserved checkpoints and deferred work
 
