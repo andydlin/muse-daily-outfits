@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B00 reference preparation**
+**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B01 approval pending**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** complete Crimson Balrog B00 reference preparation. Subject approved; project masters and V2B visual guides inspected. Classic monster ID 8150000 identity imagery visually reviewed, but exact sprite file retrieval into the reference sheet is blocked. Obtain exact sprite file, complete active reference sheet and record resolved B01 prompt for approval before generation. After foundational anatomy approval, review actual uncropped 1254 and 256 canvases at provisional encounter scale before extensive material refinement.
+**Next action:** review the completed four-reference B01 sheet and [resolved prompt](generation-records/crimson-balrog-b01.md). User supplied classic sprite screenshot and marketing artwork; native sprite measurements remain unverified. Compact wings requested. Obtain explicit B01 generation approval; after anatomy approval review actual uncropped 1254 and 256 encounter-scale canvases before extensive material refinement.
 
 ## Roadmap
 
@@ -20,7 +20,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
 | Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
-| Boss Artistic Master development | Crimson Balrog selected — B00 in progress | Independent boss anatomy, materials, silhouette and pose standards |
+| Boss Artistic Master development | B00 prepared — B01 approval pending | Independent boss anatomy, materials, silhouette and pose standards |
 | Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
