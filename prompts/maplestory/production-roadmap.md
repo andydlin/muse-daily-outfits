@@ -6,7 +6,7 @@
 
 ## Where we are now
 
-Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment can proceed independently.
+Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment is complete; ChatGPT image-tool refresh and new-image inspection remain pending independently.
 
 **Next action:** prepare the Boss Artistic Master development plan: inspect Zakum boss style master, original island boss crop and measurements, select the first boss and define its identity, core anatomy, extended silhouette, material and pose reference roles. Present the actual active reference sheet and resolved prompt for approval before generation. Boss selection and detailed plan are not yet approved.
 
@@ -52,7 +52,7 @@ See [artistic collection](hero-artistic-reference-collection-v1.md) for exact pr
 | Nov 28–29 | Default hero left facing right, boss right facing left; grounded right-facing rear screen-left foot generally closer, with native mounted/aerial exceptions. Hero V2 preferred; V1 preserved. |
 | Nov 30 | Early production-scale review adopted: evaluate 1254 canvas and actual uncropped 256 gallery before extensive micro-refinement. Prioritize identity, geometry, silhouette and visible material quality. |
 | Nov 30 | ME06-C11 approved as Mechanic V1; ME04-C7 alternate preserved. 270 px mounted assembly preference remains provisional. Far-side fist and foot micro-refinement deferred. |
-| Nov 30 | Both Mechanic originals registered in R2; reusable Keychain authentication working per Codex report; MCP refresh prepared, not deployed. |
+| Nov 30 | Both Mechanic originals registered in R2; reusable Keychain authentication working per Codex report; MCP snapshot deployed; live ChatGPT inventory independently confirmed at 13 images. |
 
 ## Parallel infrastructure checklist
 
@@ -60,10 +60,11 @@ See [artistic collection](hero-artistic-reference-collection-v1.md) for exact pr
 - [x] Permanent R2 registration and independent byte/hash/size/MIME roundtrip verification (Codex report; collection independently checked)
 - [x] Reusable macOS Keychain authentication (reported by Codex)
 - [x] Prepared MCP snapshot: 13 registered images (reported by Codex)
-- [ ] Deploy prepared MCP snapshot; validate authentication, categories, unknown IDs, integrity and regression
-- [ ] Confirm ChatGPT inventory and inspect newly accessible Hero V2 and both Mechanic assets
+- [x] Deploy prepared MCP snapshot; authentication, categories, unknown IDs, integrity and regression passed per Codex deployment report
+- [x] Confirm ChatGPT inventory: 13 images, independently verified
+- [ ] Refresh ChatGPT V0.3 plugin metadata and start new conversation; retrieve and inspect Hero V2 and both Mechanic assets (current conversation retains old image-tool schema)
 
-Live MCP last checked 2026-11-30: older ten-image snapshot. Registration commit [0aedafa](https://github.com/andydlin/muse-daily-outfits/commit/0aedafa15059944a25e76f20d054e35dbd792488). Reported R2 inventory: 14 registered objects (13 images, one archive). MCP is not a blocker for creative work; manually attach exact approved references as needed.
+Live MCP last checked 2026-11-30: 13 images (5 masters, 7 heroes, 1 hair), registry blob 85d820003b6c654716f11917c75adadf4d5d6c67. Reported deployment version 642ae198-6925-47df-9bca-a1ccde536cf9; existing endpoint and authentication unchanged. Codex reports all 17 physical R2 objects unchanged during deployment (distinct from registered inventory). Local deployment evidence files not inspected here. Registration commit [0aedafa](https://github.com/andydlin/muse-daily-outfits/commit/0aedafa15059944a25e76f20d054e35dbd792488). Reported R2 inventory: 14 registered objects (13 images, one archive). MCP is not a blocker for creative work; manually attach exact approved references as needed.
 
 ## Preserved checkpoints and deferred work
 
