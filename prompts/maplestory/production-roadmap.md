@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B02 review**
+**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B03-A pose preparation**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** review B02 non-generative 1254 and actual uncropped 256 proxy previews. B01-B approved foundational anatomy; B01 preserved. Combat orientation and material treatment remain open. Obtain approval before any further generation.
+**Next action:** prepare B03-A directional combat pose using preserved B01-B; prioritize leftward orientation after B02 scale review. Obtain explicit generation approval with individually attached references. Material refinement remains deferred.
 
 ## Roadmap
 
@@ -20,7 +20,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
 | Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
-| Boss Artistic Master development | B01-B anatomy approved — B02 review | Independent boss anatomy, materials, silhouette and pose standards |
+| Boss Artistic Master development | B01-B anatomy approved — B03-A preparation | Independent boss anatomy, materials, silhouette and pose standards |
 | Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
