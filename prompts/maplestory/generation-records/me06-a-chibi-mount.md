@@ -36,3 +36,11 @@ Create an effect-free reusable character asset. No missiles, projectile trails, 
 
 ### Evaluation gate
 Compare pilot identity and anatomical landmarks, rightward orientation, compact silhouette, equipment retention, material cohesion and effect-free readiness. Geometry and arm pose changes intentional; pilot drift requires review. Candidate B remains provisional and requires recalibration. Preserve all checkpoints; no generation during preparation. Backend reference delivery unverified.
+
+## ME06-A evaluation and approval — 2026-11-29
+
+Generated one image, ID 0fd80546-a5da-4399-9bd0-cda19f63d706. Raw PNG a_highly_detailed_cute_chibi_3d_figurine_style_re.png, verified 1254 × 1254, SHA-256 70763467c297e2c17990d9f1326b5bb0779a94bd7cd8ce1e4cf236e2ad35aacb. User approved experimental mount anatomy only: compact rounded chassis, rounded fists, short arms, stubby feet, short exhausts and seated construction. Pilot identity not approved: reconstructed hair and highlight stripe, flatter irises, rounder face, pink cheeks, altered grin/headset and rougher scarf. Orientation too frontal. Visual assessment, no exact geometry or scale measurements. Preserve raw output and ME04-C7 (verified SHA-256 bd5bbcb8f427e86c3446b20b4b8de9e2dbf7dfc340f096f4d9a8c640ea06702b, 1254 × 1254).
+
+## ME06-B preparation proposal
+
+Active sheet ME06-B_Active_References.png, two full-character inputs: Image 1 ME06-A mount anatomy and seated target; Image 2 ME04-C7 pilot identity, materials and rightward direction only, not punching pose. Exclude original island donor to reduce unwanted facial influence (hypothesis). Propose coherent full-character directional edit, then separately approved selective restoration if needed. Preserve compact mount proportions, both fists beside chassis, twin exhausts, broad feet, core, seated controls, effect-free hovering. Restore original hair, iris construction, facial contours, grin, visor, headset and scarf; no pink cheek markings or highlight stripe. Orient pilot and chassis coherently toward screen-right, not viewer. No fixed angle. Candidate B provisional; recalibrate after redesign. Active reference approval and exact prompt recording required before execution. No generation or artwork modification in preparation. No permanent standards changed.
