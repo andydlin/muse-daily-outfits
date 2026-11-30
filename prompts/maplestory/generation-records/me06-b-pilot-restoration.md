@@ -81,3 +81,24 @@ Do not redesign, reposition, resize or add anything. Preserve the exact target c
 ## ME06-C7 approval and ME06-C8 preparation
 User approved ME06-C7_Scarf_Refined.png as preserved scarf-refined foundation. Independent RGB comparison against ME06-C5 confirms 1254 × 1254, 31113 changed pixels, zero outside ME06-C7_Scarf_Mask.png. SHA-256 565241c8622110de79639838725fb0b46c8f49a6b9c5f6f4d76bf3b6679caf99. Prior reported blend cap 80%; residual embossed detailing near protected edges accepted. Preserve all checkpoints.
 ME06-C8 proposed chassis restoration: ME06-C8_Chassis_Target.png exact crop (535,665,980,1015), 445 × 350, from ME06-C7. Reuse ME04-C3_Mechanical_V3.png and ME04-C3_Armor_V3.png (both 156 × 179) as primary painted metal and supporting satin armor references respectively. Active sheet ME06-C8_Active_References.png visually inspected. Target dark central body panels only; attenuate excessive scratches and pitting, retain satin micrograin, original geometry, shading, color, hardware, gold trim and luminous components. Fists and feet excluded from this pass. Reference approval and exact prompt recording pending. No generation or source edits or permanent standards changes.
+
+## ME06-C8 approved references and exact generation prompt
+User approved three-image reference set. Five canonical specifications refreshed; active sheet visually inspected. Foundation ME06-C7_Scarf_Refined.png SHA-256 565241c8622110de79639838725fb0b46c8f49a6b9c5f6f4d76bf3b6679caf99. Image 1 ME06-C8_Chassis_Target.png 445 × 350 SHA-256 db8700018f93c58c39778d4a48dac410f7e8876b0f87360f837cc9cdb5bd81fb, exact RGB crop (535,665,980,1015) verified. Image 2 ME04-C3_Mechanical_V3.png 156 × 179 SHA-256 b97fd21ee9820e250e8d868182830dacc2078ee2f5456a9e99a05529fc890562, primary painted metal only. Image 3 ME04-C3_Armor_V3.png 156 × 179 SHA-256 7acdb67135b2efa1b20eb3797d8f5efc207f569009e79a63d32aaa241e52c887, supporting satin metal only. Active sheet SHA-256 059e6aea55a49c624728c799da3dbae6cfdbbb81f50804e0530e8776b26a333c. No generation or source edits. One donor generation pending execution approval; backend reference delivery unverified. Separate reassembly approval and zero changed pixels outside approved mask required. Fists and feet excluded. No permanent standards changes. Island camera guides not reapplied for localized material-only step.
+
+### Exact prompt
+
+Edit Image 1 only, the localized Mechanic chassis target crop from the approved ME06-C7 scarf-refined foundation. Use Image 2, Character Texture Master V3 mechanical assembly detail, as the primary reference for painted metal finish and material separation. Use Image 3, Character Texture Master V3 satin armor detail, only as a supporting reference for restrained metallic micrograin and diffuse highlights.
+
+Refine only the existing dark painted central chassis body panels. Reduce excessive scratches, pitting and irregular surface noise. Introduce a premium satin-matte painted metal finish with fine, restrained micrograin, soft controlled metallic highlights and subtle intentional wear.
+
+Preserve the original dark coloration, compact rounded chibi chassis geometry, panel curvature, dimensional shading and lighting direction. Maintain convincing rigid mechanical construction, substantial armor thickness and rugged handcrafted engineering character.
+
+Avoid pristine featureless surfaces, excessive corrosion, glossy plastic, chrome, decorative embossed patterns and textile fibers on machinery.
+
+Preserve the exact chassis silhouette, panel shapes, seams, bolts, rivets, gold trim, pipes, fittings, hydraulic connections, cockpit controls, blue circular energy core, orange indicator lights and all luminous components.
+
+Preserve both mechanical fists, both intended mechanical feet, the approved seated combat pose, pilot identity, hair, face, visor, scarf, costume, background and every non-target region.
+
+Do not transfer donor geometry, colors, hardware or decorative motifs. Do not redesign, reposition, resize or add anything.
+
+Preserve the exact target crop framing and aspect ratio (445 × 350, 89:70). Return exactly one localized edited crop, without labels, borders or additional views.
