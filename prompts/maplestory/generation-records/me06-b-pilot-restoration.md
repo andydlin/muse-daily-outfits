@@ -39,3 +39,20 @@ Proposed ME06-C3 facial cleanup: target crop (610,395,890,585), 280 × 190, from
 ## ME06-C3 approval and ME06-C4 preparation
 User approved facially refined foundation ME06-C3_Cheek_Corrected.png. Current independent RGB comparison against ME06-C2 confirms 1254 × 1254, 379 changed pixels, zero outside ME06-C3_Cheek_Mask.png. Corrected SHA-256 ead2bf6cf4f07dbfebe9cd31f552be6a609e81b805f0087b85c2acc3f07b1f90. Conservative cheek attenuation accepted; not a claim of exact optical reconstruction. Preserve all checkpoints.
 ME06-C4 proposed hair material restoration: target ME06-C4_Hair_Target.png, crop (350,90,930,480), 580 × 390, from ME06-C3. Reuse ME04-A1_Material_V3.png (478 × 146) as material-only reference. Active sheet ME06-C4_Active_References.png. Preserve existing purple lock geometry, silhouette, color, lighting, headset and facial identity. Refine prominent strands toward fine directional microfibers and diffuse highlights. Reference approval and exact prompt recording pending before generation. No generation or source modification in preparation; no permanent standards changed.
+
+## ME06-C4 approved references and exact generation prompt
+User approved two-image reference set. Five canonical specifications refreshed. Active reference sheet inspected. Image 1 ME06-C4_Hair_Target.png, 580 × 390, SHA-256 57241279d60e70bb717f85127cef734906a3a0f83314339414dd5c2523e4d78d; exact RGB crop (350,90,930,480) verified against ME06-C3_Cheek_Corrected.png, SHA-256 ead2bf6cf4f07dbfebe9cd31f552be6a609e81b805f0087b85c2acc3f07b1f90. Image 2 ME04-A1_Material_V3.png, 478 × 146, SHA-256 eb01884291dfe5cf5957a3faf0cbcefda97dd1755067669f246d927b1b69c7ef, material only. Preserve all checkpoints. One localized donor generation pending explicit execution approval; backend reference delivery unverified. Subsequent selective reassembly requires separate approval and zero changed pixels outside approved hair mask. No permanent standards changed.
+
+### Exact prompt
+
+Edit Image 1 only, the localized Mechanic hair target crop from the approved ME06-C3 facially refined foundation. Use Image 2, the cropped brown Warrior hair from Character Texture Master V3, strictly as a material reference.
+
+Refine only the existing purple hair surface. Preserve the exact hairstyle silhouette, individual lock shapes, volume, layering, direction, purple coloration, hairline, camera, framing and lighting direction.
+
+Replace prominent separated strands and irregular surface detailing with fine, densely packed directional plush-like microfibers that follow each existing sculpted lock. Introduce gentle surface softness and controlled diffuse highlights while preserving dimensional shading, sculpted volume and readable lock boundaries.
+
+Maintain a premium handcrafted miniature appearance: sculpted in form, plush in material. Keep the refinement subtle and avoid excessive fuzz, coarse yarn, flat felt, glossy plastic, carved resin or realistic human hair.
+
+Do not transfer the reference hairstyle, brown coloration, anatomy or composition. Preserve the exact headset construction, visor, eyes, eyebrows, facial contours, approved cheek correction, expression, scarf, machinery, background and every non-hair region.
+
+Do not redesign, reposition, resize or add anything. Preserve the exact target crop framing and aspect ratio (580 × 390, 58:39). Return exactly one localized edited crop, without labels, borders or additional views.
