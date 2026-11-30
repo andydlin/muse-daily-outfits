@@ -1,0 +1,91 @@
+# MapleStory Islands — Production Roadmap
+
+**Last updated: 2026-11-30 | Current milestone: Boss Artistic Master preparation (not started)**
+
+> Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
+
+## Where we are now
+
+Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Boss artistic development is the recommended next creative milestone. MCP deployment can proceed independently.
+
+**Next action:** prepare the Boss Artistic Master development plan: inspect Zakum boss style master, original island boss crop and measurements, select the first boss and define its identity, core anatomy, extended silhouette, material and pose reference roles. Present the actual active reference sheet and resolved prompt for approval before generation. Boss selection and detailed plan are not yet approved.
+
+## Roadmap
+
+| Milestone | Status | Remaining work |
+|---|---|---|
+| Island artistic direction | Complete | Preserve composition, texture and Zakum masters |
+| Hybrid Assembly V3 | Approved, ongoing validation | Cross-encounter repeatability and structural fidelity |
+| Original Island V3.1 blueprint/toolkit | Complete for original configuration | Validate portability to other encounters |
+| Fighter and Mage artistic references | Complete artistically | Encounter-specific structural placement |
+| Hero Artistic Master V2 | Complete artistically; registered | Background/shadow cleanup if needed, integration |
+| Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
+| Boss Artistic Master development | Next — preparation pending | Independent boss anatomy, materials, silhouette and pose standards |
+| Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
+| Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
+| Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
+
+## Artistic reference inventory
+
+| Reference | ID | Role |
+|---|---|---|
+| Island Composition V1 | MSI-MASTER-003 | Composition and framing |
+| Character Texture V3 | MSI-MASTER-002 | Primary material authority only |
+| Zakum Boss Style V1 | MSI-MASTER-004 | Existing boss artistic authority, not universal anatomy |
+| Fighter V1 | MSI-HERO-002 | Artistic cohesion and directional stance |
+| Mage V1 | MSI-HERO-003 | Foundational display reference |
+| Mage M05-B | MSI-HERO-004 | Preferred encounter-ready Mage |
+| Hero V1 | MSI-MASTER-005 | Preserved original |
+| Hero V2 | MSI-HERO-007 | Preferred active Hero-specific master |
+| Mechanic V1 / ME06-C11 | MSI-HERO-008 | Primary seated combat-ready mount |
+| Mechanic ME04-C7 | MSI-HERO-009 | Alternate punching variant |
+
+See [artistic collection](hero-artistic-reference-collection-v1.md) for exact provenance and limitations. This is a selected active/reference inventory, not the full R2 registry.
+
+## Latest decisions
+
+| Date | Decision |
+|---|---|
+| Nov 25 | Hybrid Assembly V3 localized crop assembly preferred; measured composites govern arrangement. |
+| Nov 25–27 | Original Island V3.1 toolkit approved for its specific configuration; preserve foundations and checkpoints. |
+| Nov 27 | Texture V3 primary material authority only; sculpted hair form with plush-like fine textile material. Two-step generation preparation/approval then execution; one generation per approved step. |
+| Nov 28–29 | Default hero left facing right, boss right facing left; grounded right-facing rear screen-left foot generally closer, with native mounted/aerial exceptions. Hero V2 preferred; V1 preserved. |
+| Nov 30 | Early production-scale review adopted: evaluate 1254 canvas and actual uncropped 256 gallery before extensive micro-refinement. Prioritize identity, geometry, silhouette and visible material quality. |
+| Nov 30 | ME06-C11 approved as Mechanic V1; ME04-C7 alternate preserved. 270 px mounted assembly preference remains provisional. Far-side fist and foot micro-refinement deferred. |
+| Nov 30 | Both Mechanic originals registered in R2; reusable Keychain authentication working per Codex report; MCP refresh prepared, not deployed. |
+
+## Parallel infrastructure checklist
+
+- [x] Mechanic artistic approval and canonical documentation
+- [x] Permanent R2 registration and independent byte/hash/size/MIME roundtrip verification (Codex report; collection independently checked)
+- [x] Reusable macOS Keychain authentication (reported by Codex)
+- [x] Prepared MCP snapshot: 13 registered images (reported by Codex)
+- [ ] Deploy prepared MCP snapshot; validate authentication, categories, unknown IDs, integrity and regression
+- [ ] Confirm ChatGPT inventory and inspect newly accessible Hero V2 and both Mechanic assets
+
+Live MCP last checked 2026-11-30: older ten-image snapshot. Registration commit [0aedafa](https://github.com/andydlin/muse-daily-outfits/commit/0aedafa15059944a25e76f20d054e35dbd792488). Reported R2 inventory: 14 registered objects (13 images, one archive). MCP is not a blocker for creative work; manually attach exact approved references as needed.
+
+## Preserved checkpoints and deferred work
+
+Five approved artistic encounter checkpoints: Mechanic × Pianus; Paladin × Zakum Integrated V5; Wild Hunter × Horntail D-N; Hero × Black Mage F-N; Fighter × Jr. Balrog D10. Artistic approval is not universal structural approval. Preserve all without regeneration. Deferred: remaining framing/scale discrepancies, cross-encounter toolkit validation, background cleanup on separate derivatives, Mechanic microscopic passes only if consequential at production scale.
+
+## Standards at a glance
+
+Fixed: 1254 × 1254 final canvas, #F3E6DD final background, no exterior shadow, premium handcrafted miniature (not cubby mascot). Provisional V2B A: width 1074, margins 90, elevation 7°, floor depth 127, rim y846, bottom y1079, underside 233, standing hero 225 px. Original Island V3.1 uses reference-specific 9° orthographic calibration; do not generalize. No universal boss ratio. Mechanic 270 px is a posed mounted assembly candidate, not standing anatomy.
+
+## Canonical reading links
+
+- [Floating islands](floating-islands.md)
+- [Hybrid Assembly V3](hybrid-assembly-workflow-v3.md)
+- [Hero/boss scale and camera](hero-boss-island-master-v1.md)
+- [Hero pairing](hero-pairing.md)
+- [Shared materials](../shared/plush-materials.md)
+- [Original Island V3.1 toolkit](original-island-production-blueprint-v3.md)
+- [Hero artistic collection](hero-artistic-reference-collection-v1.md)
+- [Hero style guide](hero-style-guide-v0-1.md)
+- [Hero generation prompt](hero-generation-prompt.md)
+- [Mechanic development record](generation-records/me06-b-pilot-restoration.md)
+
+## Dashboard maintenance
+
+Suggested practice: open this page at the beginning of each production session; update current milestone, next action, completed work and dated decisions after explicit approvals or verified technical changes. Link detailed records instead of duplicating them. Label proposals, provisional standards, reported results and independently verified results distinctly. Keep historical assets intact. This page is a navigation/status aid; canonical specifications govern production. No automatic background synchronization is configured.
