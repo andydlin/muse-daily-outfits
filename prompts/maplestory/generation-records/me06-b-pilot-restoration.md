@@ -102,3 +102,7 @@ Preserve both mechanical fists, both intended mechanical feet, the approved seat
 Do not transfer donor geometry, colors, hardware or decorative motifs. Do not redesign, reposition, resize or add anything.
 
 Preserve the exact target crop framing and aspect ratio (445 × 350, 89:70). Return exactly one localized edited crop, without labels, borders or additional views.
+
+## ME06-C9 approval and ME06-C10 preparation
+User approved ME06-C9_Chassis_Refined.png as preserved chassis-refined foundation. Independent RGB comparison against ME06-C7 confirms 1254 × 1254, 14070 changed pixels, zero outside ME06-C9_Chassis_Mask.png. SHA-256 ff8fa911db99e17424821e42b7c2ca05fe10dc7686edcfbb674d404d15f617df. Prior reported blend cap 78%; residual weathering accepted. Preserve all checkpoints.
+ME06-C10 proposed near-side screen-left fist restoration: ME06-C10_Fist_Target.png exact crop (210,630,610,980), 400 × 350, from ME06-C9. Reuse ME04-C5_Mechanical_V3.png and ME04-C5_Armor_V3.png (156 × 179 each) as primary mechanical material and supporting satin armor references. ME06-C10_Active_References.png visually inspected. Reduce embossed flexible segment patterns and excessive plate pitting; preserve rigid/flexible distinction, geometry, articulation, color, shading, gold collars and hardware. Far fist and feet excluded from this pass. Separate masks and transfer strengths pending. Reference approval and exact prompt recording pending. No generation, source edits or permanent standards changes. Island geometry guides not reapplied for localized material preparation.
