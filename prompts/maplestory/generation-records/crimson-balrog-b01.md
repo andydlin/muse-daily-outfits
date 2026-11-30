@@ -28,3 +28,9 @@ After B01 anatomy approval, perform non-generative provisional encounter placeme
 ## B03-A proposed directional pose
 
 Preserve B01-B as primary identity, anatomy and material foundation. Rotate head, gaze, torso and pelvis coherently toward screen-left in a three-quarter airborne combat pose. Retain chunky fists, compact wings, skull armor on its anatomical shoulder, horns, expression and cloven hooves. No material redesign, effects or environment. One candidate only after explicit approval. Proposed active references: B01-B and classic sprite; sprite governs direction and identity only, not wing dimensions. No fixed angle or scale lock.
+
+## B03-A2 localized floating pose preparation
+
+B03-A approved overall; preserve original. Proposed crop origin (281,713), size 794 × 541, original 1254 square. Binary mask B03A2_edit_mask.png bounds (347,779,1036,1232), exclusive right/bottom. R01 B03A2_R01_Lower_Body_Crop.png sole edit target; R02 B03A2_R02_B03A_Foundation.png context only, byte-preserving copy. Mask review is planning only. Await explicit generation approval.
+
+Resolved prompt: Edit only the supplied lower-body crop R01, using R02 solely for context. Lower the screen-left raised knee and hoof into a relaxed hanging airborne pose, gently bend both knees, and subtly emphasize the nearer screen-right leg (approximately 5–10% apparent volume, experimental). Preserve pelvis rotation, compact chibi anatomy, fur, cloven hooves, lighting, background and crop framing. No running stride or ground contact. Do not redesign any other feature. Return exactly one localized crop. Register and reassemble separately using approved mask; verify zero changed pixels outside mask. Reject clipping or registration drift. No generation yet.
