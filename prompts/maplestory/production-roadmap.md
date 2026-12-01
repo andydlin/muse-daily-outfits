@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Hero V2 × Crimson Balrog — I02-A3b Orbis pavilion composite review**
+**Last updated: 2026-11-30 | Current milestone: Hero V2 × Crimson Balrog — I02-A4 Orbis celestial ornament preparation**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** review I02-A3b pavilion composite at 1254 and uncropped 256. I02-A3 artistic candidate approved and original source preserved. Non-generative reassembly resized source to 280 × 315, registered at (320,365), with 8 px inward feather within approved (385,400,555,640) mask. Zero changed pixels outside mask; foundation SHA-256 unchanged. Exact object silhouette not independently segmented; visual seam review at island scale only. Composite approval pending, then I02-A4 preparation. I02-A2b composite approved with encounter-specific dimensional deviation. I02-A2a statue artistically approved; original source and I02-A foundation preserved. Reassembly verified zero changed pixels outside approved mask; crop resized to 290 × 350 and translated 38 px left, feathered inside mask. Statue silhouette differs from 80 × 235 px target; deviation accepted for this encounter only. Approved sequence: I02-A3 winged turquoise pavilion (placement reassessment), I02-A4 crimson-and-gold celestial ornament, I02-A5 selective pastel masonry, I02-A6 full 1254 and uncropped 256 environment review, then character integration. Each generation requires separate preparation and execution approval. I01-C candidate C remains provisional: 82% scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap; revised boss hover clearance 15 px. No universal scale lock.
+**Next action:** prepare I02-A4 localized crimson-and-gold celestial ornament; review placement, mask, references and prompt before generation. I02-A3c corrected pavilion footing approved; supporting masonry restored non-generatively without pavilion movement or resizing (reported 3,732 changed pixels, zero outside correction mask). Preserve I02-A3c and all sources. Historical I02-A3b review: I02-A3 artistic candidate approved and original source preserved. Non-generative reassembly resized source to 280 × 315, registered at (320,365), with 8 px inward feather within approved (385,400,555,640) mask. Zero changed pixels outside mask; foundation SHA-256 unchanged. Exact object silhouette not independently segmented; visual seam review at island scale only. Superseded by approved I02-A3c footing correction. I02-A2b composite approved with encounter-specific dimensional deviation. I02-A2a statue artistically approved; original source and I02-A foundation preserved. Reassembly verified zero changed pixels outside approved mask; crop resized to 290 × 350 and translated 38 px left, feathered inside mask. Statue silhouette differs from 80 × 235 px target; deviation accepted for this encounter only. Approved sequence: I02-A3 winged turquoise pavilion (placement reassessment), I02-A4 crimson-and-gold celestial ornament, I02-A5 selective pastel masonry, I02-A6 full 1254 and uncropped 256 environment review, then character integration. Each generation requires separate preparation and execution approval. I01-C candidate C remains provisional: 82% scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap; revised boss hover clearance 15 px. No universal scale lock.
 
 ## Roadmap
 
@@ -22,7 +22,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
 | Boss Artistic Master development | Crimson Balrog artistically complete; registered | Independent boss anatomy, materials, silhouette and pose standards |
 | Crimson Balrog B04 registration | Complete | None for registration; structural integration separate |
-| Hero × Boss integrated validation | In progress; I02-A3b review | Pavilion, ornamentation, masonry, environment review, character integration |
+| Hero × Boss integrated validation | In progress; I02-A4 preparation | Ornamentation, masonry, environment review, character integration |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
 
@@ -77,6 +77,8 @@ Crimson Balrog B01-B and B03-A3 are registered as MSI-BOSS-001 and MSI-BOSS-002;
 | Nov 30 | I02-A2b approved with dimensional deviation; checkpoint preserved. I02-A3 rear-left pavilion proposal prepared; execution pending. |
 
 | Nov 30 | I02-A3 pavilion artistically approved; I02-A3b masked reassembly completed without generation. Zero changed pixels outside mask; composite review pending. |
+
+| Nov 30 | I02-A3c corrected pavilion checkpoint approved; supporting masonry restored. I02-A4 preparation authorized, no generation. |
 
 ## Parallel infrastructure checklist
 
