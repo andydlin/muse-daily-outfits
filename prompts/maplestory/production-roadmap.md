@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Hero V2 × Crimson Balrog — I02-A environment preparation**
+**Last updated: 2026-11-30 | Current milestone: Hero V2 × Crimson Balrog — I02-A2a localized Orbis statue preparation**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** review I02-A empty Orbis Sky Ruins environment references and prompt; obtain explicit generation approval. I01-C candidate C approved provisionally: 82% character scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap, 50 px trial hover clearance. No universal scale lock.
+**Next action:** execute one I02-A2a localized winged statue crop after explicit execution approval; see [resolved prompt and reference roles](generation-records/i02-a2a-orbis-statue.md). I02-A empty environment candidate generated and artistically favored; preserve as foundation, with structural validation pending. I01-C candidate C approved provisionally: 82% character scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap. Revised spatial reservation guide lowers boss by 35 px from 50 to 15 px projected hover clearance. Pavilion deferred. No universal scale lock.
 
 ## Roadmap
 
@@ -22,7 +22,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
 | Boss Artistic Master development | Crimson Balrog artistically complete; registered | Independent boss anatomy, materials, silhouette and pose standards |
 | Crimson Balrog B04 registration | Complete | None for registration; structural integration separate |
-| Hero × Boss integrated validation | In progress; I01-C approved provisionally | Select encounter, measured composite, localized assembly, full-size and gallery review |
+| Hero × Boss integrated validation | In progress; I02-A2a prepared | Statue crop generation and review, measured reassembly, character integration, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
 
@@ -69,6 +69,8 @@ Crimson Balrog B01-B and B03-A3 are registered as MSI-BOSS-001 and MSI-BOSS-002;
 | Nov 30 | B03-B approved; Crimson Balrog artistic development concluded; microscopic refinement deferred; B04 archive prepared. |
 
 | Nov 30 | ChatGPT V0.3 refreshed schema and boss filter verified; MSI-BOSS-001/002 returned actual PNG images and were visually inspected; server integrity metadata matched registered hashes and sizes. B04 complete. |
+
+| Nov 30 | I01-C candidate C approved provisionally; boss reservation lowered 35 px to 15 px hover clearance. I02-A empty environment generated; I02-A2a statue prompt recorded verbatim, execution pending. Pavilion deferred. |
 
 ## Parallel infrastructure checklist
 
