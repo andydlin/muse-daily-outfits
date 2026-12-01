@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-12-01 | Current milestone: Hero V2 × Crimson Balrog — I02-A4 Orbis celestial ornament execution ready**
+**Last updated: 2026-12-01 | Current milestone: Hero V2 × Crimson Balrog — I02-A4b approved; I02-A5 masonry review**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** execute one localized I02-A4 crimson-and-gold celestial ornament candidate in a separate execution turn using the [approved exact prompt and reference roles](generation-records/i02-a4-orbis-celestial-ornament.md). Preparation approved; no generation performed. I02-A3c corrected pavilion footing approved; supporting masonry restored non-generatively without pavilion movement or resizing (reported 3,732 changed pixels, zero outside correction mask). Preserve I02-A3c and all sources. Historical I02-A3b review: I02-A3 artistic candidate approved and original source preserved. Non-generative reassembly resized source to 280 × 315, registered at (320,365), with 8 px inward feather within approved (385,400,555,640) mask. Zero changed pixels outside mask; foundation SHA-256 unchanged. Exact object silhouette not independently segmented; visual seam review at island scale only. Superseded by approved I02-A3c footing correction. I02-A2b composite approved with encounter-specific dimensional deviation. I02-A2a statue artistically approved; original source and I02-A foundation preserved. Reassembly verified zero changed pixels outside approved mask; crop resized to 290 × 350 and translated 38 px left, feathered inside mask. Statue silhouette differs from 80 × 235 px target; deviation accepted for this encounter only. Approved sequence: I02-A3 winged turquoise pavilion (placement reassessment), I02-A4 crimson-and-gold celestial ornament, I02-A5 selective pastel masonry, I02-A6 full 1254 and uncropped 256 environment review, then character integration. Each generation requires separate preparation and execution approval. I01-C candidate C remains provisional: 82% scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap; revised boss hover clearance 15 px. No universal scale lock.
+**Next action:** review whether I02-A5 pastel masonry is necessary; deferral proposed pending user approval, then I02-A6 environment review and measured character integration. I02-A4 artistic candidate and I02-A4b selective reassembly approved. Prior assembly reported 14 px downward registration, 5 px inward feather, zero changed pixels outside mask and visually coherent attachment; no additional generation. Preserve all sources. See [approved prompt and reference roles](generation-records/i02-a4-orbis-celestial-ornament.md). I02-A3c corrected pavilion footing approved; supporting masonry restored non-generatively without pavilion movement or resizing (reported 3,732 changed pixels, zero outside correction mask). Preserve I02-A3c and all sources. Historical I02-A3b review: I02-A3 artistic candidate approved and original source preserved. Non-generative reassembly resized source to 280 × 315, registered at (320,365), with 8 px inward feather within approved (385,400,555,640) mask. Zero changed pixels outside mask; foundation SHA-256 unchanged. Exact object silhouette not independently segmented; visual seam review at island scale only. Superseded by approved I02-A3c footing correction. I02-A2b composite approved with encounter-specific dimensional deviation. I02-A2a statue artistically approved; original source and I02-A foundation preserved. Reassembly verified zero changed pixels outside approved mask; crop resized to 290 × 350 and translated 38 px left, feathered inside mask. Statue silhouette differs from 80 × 235 px target; deviation accepted for this encounter only. Approved sequence: I02-A3 winged turquoise pavilion (placement reassessment), I02-A4 crimson-and-gold celestial ornament, I02-A5 selective pastel masonry, I02-A6 full 1254 and uncropped 256 environment review, then character integration. Each generation requires separate preparation and execution approval. I01-C candidate C remains provisional: 82% scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap; revised boss hover clearance 15 px. No universal scale lock.
 
 ## Roadmap
 
@@ -22,7 +22,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
 | Boss Artistic Master development | Crimson Balrog artistically complete; registered | Independent boss anatomy, materials, silhouette and pose standards |
 | Crimson Balrog B04 registration | Complete | None for registration; structural integration separate |
-| Hero × Boss integrated validation | In progress; I02-A4 execution ready | Ornamentation, masonry, environment review, character integration |
+| Hero × Boss integrated validation | In progress; I02-A4b approved | Masonry decision, environment review, character integration |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
 
@@ -81,6 +81,8 @@ Crimson Balrog B01-B and B03-A3 are registered as MSI-BOSS-001 and MSI-BOSS-002;
 | Nov 30 | I02-A3c corrected pavilion checkpoint approved; supporting masonry restored. I02-A4 preparation authorized, no generation. |
 
 | Dec 1 | I02-A4 placement, reference roles, editing envelope and exact prompt approved and recorded; execution pending. |
+
+| Dec 1 | I02-A4b ornament composite approved. Masonry deferral proposed after actual 256 px review; not yet approved. |
 
 ## Parallel infrastructure checklist
 
