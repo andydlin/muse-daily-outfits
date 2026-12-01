@@ -1,6 +1,6 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-11-30 | Current milestone: Crimson Balrog — B04 complete; Hero × Boss integrated validation preparation**
+**Last updated: 2026-11-30 | Current milestone: Hero V2 × Crimson Balrog — I02-A environment preparation**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
@@ -8,7 +8,7 @@
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
 
-**Next action:** select an encounter for Hero × Boss integrated validation and prepare a measured composite plan for approval. B04 registration, MCP deployment, refreshed ChatGPT schema, boss filter and both actual boss image retrievals and visual inspections are complete.
+**Next action:** review I02-A empty Orbis Sky Ruins environment references and prompt; obtain explicit generation approval. I01-C candidate C approved provisionally: 82% character scale, 175 px hero, 262 px boss, 90 px inward movement each, 110 px projected gap, 50 px trial hover clearance. No universal scale lock.
 
 ## Roadmap
 
@@ -22,7 +22,7 @@ Hero artistic development has reached a useful stopping point: Fighter, Mage, He
 | Mechanic Artistic Master V1 | Complete artistically; registered | Hover clearance, camera and integrated scale validation |
 | Boss Artistic Master development | Crimson Balrog artistically complete; registered | Independent boss anatomy, materials, silhouette and pose standards |
 | Crimson Balrog B04 registration | Complete | None for registration; structural integration separate |
-| Hero × Boss integrated validation | Planned | Select encounter, measured composite, localized assembly, full-size and gallery review |
+| Hero × Boss integrated validation | In progress; I01-C approved provisionally | Select encounter, measured composite, localized assembly, full-size and gallery review |
 | Series-wide geometry and scale | Provisional | Validate diverse encounters before explicit lock |
 | Reusable component library | Future direction | Curate approved hair, faces, anatomy, poses, equipment, bosses and environments |
 
