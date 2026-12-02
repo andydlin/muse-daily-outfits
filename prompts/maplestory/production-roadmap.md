@@ -4,6 +4,11 @@
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
+
+## Cinematic art direction — research checkpoint (2026-12-02)
+
+C00–C04 analytical research preserved and documentation approved; no production adoption or artwork execution authorized. See [experimental photographic prompt](cinematic-art-direction-v1.md) and [research record](generation-records/cinematic-development-study-v1.md). Next: review and separately authorize independent C01–C03 derivative tests, then C04 combined validation, C05 foundation, C06 lighting inheritance, C07 transferability and C08 adoption review. Exact lossless I04 equivalence unverified; attached JPEG accepted for comparative analysis. I04 permanent R2 registration deferred as separate infrastructure work, not a prerequisite. Existing production standards and approved artwork unchanged.
+
 ## Where we are now
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
