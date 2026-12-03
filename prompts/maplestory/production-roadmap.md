@@ -9,6 +9,12 @@
 
 C00–C04 analytical research preserved and documentation approved; no production adoption or artwork execution authorized. See [experimental photographic prompt](cinematic-art-direction-v1.md) and [research record](generation-records/cinematic-development-study-v1.md). Next: review and separately authorize independent C01–C03 derivative tests, then C04 combined validation, C05 foundation, C06 lighting inheritance, C07 transferability and C08 adoption review. Exact lossless I04 equivalence unverified; attached JPEG accepted for comparative analysis. I04 permanent R2 registration deferred as separate infrastructure work, not a prerequisite. Existing production standards and approved artwork unchanged.
 
+## Experimental 3D Asset Development V1 — research closeout (2026-12-03)
+
+Windows RTX 5080 infrastructure and V3.1 reproduction validated. Hero B is the first approved experimental 3D Hero checkpoint. Phase 5A is closed with Variant B — Soft Textile V1 approved as the preferred experimental Blender hair material. Preserve the source GLB, Blender comparative renders, segmentation and rasterization research, and the Meshy Auto Split derivative. See [3D Asset Development V1](generation-records/3d-asset-development-v1.md).
+
+The next proposed research track is Phase 6A — Original Island 3D Environment Retrieval and Validation. Confirm the existing Meshy asset against the exact original environment reference before authorizing retrieval. Hybrid Assembly V3 continues as the established production workflow.
+
 ## Where we are now
 
 Hero artistic development has reached a useful stopping point: Fighter, Mage, Hero V2 and Mechanic V1 are approved artistic references. Mechanic permanent storage and roundtrip verification are complete. Crimson Balrog artistic development and B04 permanent registration are complete; structural integration remains separate. MCP deployment and ChatGPT V0.3 image retrieval and visual inspection are complete for Hero V2 and both Mechanic references.
