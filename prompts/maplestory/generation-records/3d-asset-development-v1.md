@@ -42,3 +42,8 @@ Local production archive is under MapleStory-Production. In Blender/Hero_B_Studi
 ## Future research and next gate
 
 Investigate a reusable Blender material library, semantic component separation, hair and cape animation, procedural wind and secondary motion, and animated miniature floating islands. These directions are exploratory. Phase 6A proposes read-only identity confirmation and separately approved retrieval and validation of the existing Original Island candidate. Phase 6A starts with source identity verification. Retrieval awaits separate approval.
+
+
+## Original Island photographic research closeout
+
+Phase 6F-8D2 is artistically approved. F0 is the preferred encounter-specific focus at 0.613958 m. The 50 cm S2 miniature uses the 42 mm E2 camera at 2°, f/5.6, scale-compensated R2 lighting, +1 EV with AgX Medium High Contrast, and scale-normalized D3 atmosphere. Experimental review prioritizes the complete 1254 × 1254 image and native matched crops, with optional 256 px gallery checks. See the [optical research closeout](original-island-optical-research-closeout.md) for verified findings, reproducibility, preserved checkpoints, and remaining limitations.

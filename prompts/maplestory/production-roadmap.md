@@ -13,7 +13,7 @@ C00–C04 analytical research preserved and documentation approved; no productio
 
 Windows RTX 5080 infrastructure and V3.1 reproduction validated. Hero B is the first approved experimental 3D Hero checkpoint. Phase 5A is closed with Variant B — Soft Textile V1 approved as the preferred experimental Blender hair material. Preserve the source GLB, Blender comparative renders, segmentation and rasterization research, and the Meshy Auto Split derivative. See [3D Asset Development V1](generation-records/3d-asset-development-v1.md).
 
-The next proposed research track is Phase 6A — Original Island 3D Environment Retrieval and Validation. Confirm the existing Meshy asset against the exact original environment reference before authorizing retrieval. Hybrid Assembly V3 continues as the established production workflow.
+Original Island photographic research is complete at the experimental F0 checkpoint. Next: Phase 6G-1 texture atlas and material diagnostics. Continue with preservation-first architectural separation research in 6H, then shared cinematic lighting refinement in 6I. V3.1 remains the structural authority and Hybrid Assembly V3 remains the established production workflow. See the [optical research closeout](generation-records/original-island-optical-research-closeout.md).
 
 ## Where we are now
 

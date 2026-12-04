@@ -66,7 +66,7 @@ Maintain the 1254 × 1254 canvas and uninterrupted #F3E6DD final exterior backgr
 
 No exterior cast shadow, ground plane, reflection or unrelated atmospheric effects.
 
-Evaluate photographic coherence at full resolution and actual uncropped 256 × 256 production scale.
+Evaluate experimental photographic quality first on the complete 1254 × 1254 image. Use matched native-resolution close-ups to inspect craftsmanship, materials, lighting and optical transitions. Use uncropped 256 px previews optionally for downstream gallery compatibility. Gallery readability must not override the full-resolution artistic decision.
 
 This photographic direction supplements existing artistic and structural authorities. It does not replace them.
 
