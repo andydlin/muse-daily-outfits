@@ -37,6 +37,14 @@ A preserves the imported split shader. B adds 0.05 mapped roughness, 0.10 sheen 
 
 Retrieve and hash an existing asset after approval. Save an immutable original, then import a scratch derivative. Check topology, UVs and PBR maps. Render matched 1254 studio views and actual uncropped 256 views. Separate components only for a measured need. Isolate the material assignment, compare against the matching derivative baseline, and record approval before promotion. Keep this track separate from the current Hybrid Assembly V3 crop, registration and reinsertion workflow.
 
+### Approval within experimental 3D research
+
+Once the user explicitly approves the objective, methods, preservation requirements, and any credit budget, proceed with routine technical diagnostics, reversible scratch material transfers, controlled Blender comparisons and renders, validation, and review packaging within that scope. Record settings, findings, deviations, source integrity, and spending. Group related work for review at meaningful milestones.
+
+Pause for significant artistic decisions, unexpected geometry or UV discrepancies outside authorized tolerances, destructive or permanent asset changes, spending outside the approved budget, major research-direction changes, permanent adoption of materials or production standards, and canonical GitHub changes. A scratch exception applies only to the explicitly authorized candidate and extent.
+
+This approval model applies only to experimental 3D research. Existing Hybrid Assembly V3 image-generation and artistic approval safeguards continue to apply as written.
+
 Local production archive is under MapleStory-Production. In Blender/Hero_B_Studio_Experiment_01, studio.py and prepare_previews.py reproduce the locked studio comparisons. In Blender/Hero_B_Hair_Mask_02, start with Reproduction.txt and Run_Experiment.ps1. The isolated environment, dependencies.txt and Checkpoint.json belong with capture.py, segment.py, projection.py, fusion.py, uv_refinement.py, and review.py. To reproduce Phase 4C without inference, use export_mesh.py, raster.py, fusion.py and run.py with the saved Phase 4B cameras and logits. In Meshy/Hero_B_Phase_4D_Auto_Split_01, validate.py and compare_aligned.py inspect the preserved split GLB. In Blender/Hero_B_Phase_5A_Materials_01, use the locked B scene, material_experiment.py and prepare_review.py. Append the Handcrafted Hair | Textile Controls node group from B_Hair_Material.blend for experiments. Controls include mapped roughness, roughness lift, sheen, mapped normal, fiber height, strength, distance and taper. Use a new scratch output directory for reproductions.
 
 ## Future research and next gate
