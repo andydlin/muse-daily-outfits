@@ -5,6 +5,10 @@
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 
+## Ludibrium — Mechanical Time Chamber (2026-12-05)
+
+L00 artistic direction approved. Modern Global Clocktower references govern central red/blue/gold clock apparatus, mechanical side columns and subdued olive-green industrial deck; original map supplies nostalgic decorative details and blue framework. Original Fighter island remains photographic/composition benchmark. Approved direction includes receding connected mechanical arches, partially concealed clockwork, restrained temporal atmosphere and tapered mechanical underside. Empty environment first, future Hero/Papulatus integration and independent Meshy/Blender research later. Next: L01 non-generative spatial blueprint and actual 256 px review; geometry, scale, placement and effect intensity remain provisional. No generation or editing authorized; preserve all existing masters and parallel research tracks.
+
 ## Cinematic art direction — research checkpoint (2026-12-02)
 
 C00–C04 analytical research preserved and documentation approved; no production adoption or artwork execution authorized. See [experimental photographic prompt](cinematic-art-direction-v1.md) and [research record](generation-records/cinematic-development-study-v1.md). Next: review and separately authorize independent C01–C03 derivative tests, then C04 combined validation, C05 foundation, C06 lighting inheritance, C07 transferability and C08 adoption review. Exact lossless I04 equivalence unverified; attached JPEG accepted for comparative analysis. I04 permanent R2 registration deferred as separate infrastructure work, not a prerequisite. Existing production standards and approved artwork unchanged.
