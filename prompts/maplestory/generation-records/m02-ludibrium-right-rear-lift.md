@@ -31,3 +31,6 @@ No ground plane, exterior cast shadow, display pedestal, characters, text, label
 1254 × 1254 square composition.
 
 The result should look like a beautifully crafted miniature mechanical sculpture, not a simplified CAD model, primitive blockout or generic industrial arch.
+
+## M02-A1 execution and review — 2026-12-06
+One image generated after separate approval with manually attached R01; backend delivery unverified. Generation ID 00b48a1e-fbec-49b5-adda-3f09ca80b862. Output a_detailed_finely_crafted_steampunk_industrial_c.png, 1254×1254, SHA-256 b98438a348ac1f54d03691c0fb967affd28530a971c5e2ab5d43e2715cdd23ae. R01 hash independently rechecked matches lock. Strong isolated detailed blue/brass miniature, open spaces, cog, shaft, chain and joints; partial design fidelity: larger brass arch clamps, heavier feet/base rail, more pronounced wear and inferred hidden construction, gear prominence and camera differ. Background corner RGB 247,226,211 not exact target. Near-full framing, no clipping apparent. Recommend preserve as experimental reconstruction input candidate pending user approval, not structural or final artistic master. Meshy fidelity, topology, fit, relightability untested. No paid task authorized.
