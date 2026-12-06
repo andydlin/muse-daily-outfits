@@ -7,6 +7,10 @@
 
 ## Ludibrium — Mechanical Time Chamber (2026-12-05)
 
+### Ludibrium execution-order revision — approved 2026-12-05
+Current next action: L03-B elevated front reconstruction reference preparation, then L03-C underside and L03-D rear/cross-view validation before any Meshy testing. L03-A baseline deferred, not canceled. Sole proposed L03-B active design authority Artistic Master V1. Await exact prompt/reference approval and separate execution. No generation or Meshy submission. This supersedes earlier baseline-first sequencing only.
+
+
 **Current focus:** L02-A approved as Ludibrium Artistic Master V1; byte-identical archive verified (SHA-256 7db1b56d6bb8db9d5d93f357fd38866b02a8d10f1859e21653273157afa7a208). Transition to [experimental 3D reconstruction research](generation-records/l03-ludibrium-reconstruction-research.md) approved. Next L03-A unchanged single-image Meshy baseline; no task submitted. Later elevated front, underside, cross-view validation, controlled comparisons and Blender development. Defer 2D framing corrections; preserve all masters, final presentation standards and parallel tracks. No additional artwork authorized.
 
 
