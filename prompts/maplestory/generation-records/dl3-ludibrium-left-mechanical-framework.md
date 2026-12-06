@@ -27,3 +27,6 @@ Keep the complete assembly sharply focused with soft neutral studio lighting. Do
 The output will serve as a standalone image-to-3D reconstruction reference. Environmental depth of field will be introduced later in Blender.
 
 Center the complete component with generous clearance on a 1254 × 1254 canvas against a uniform #F3E6DD background. No exterior cast shadow, text, labels or additional objects.
+
+## DL3-C evaluation — 2026-12-06
+Two separately authorized single-image executions. C1 gen_id 66cdfd39-ccbe-4961-a179-051e2594c659, SHA-256 86dc93679827a957063a653a5d743d4d07761c6d276adc1391e5e48261480b41. C2 manually attached crop retry gen_id c9cf077c-731f-4913-a638-569bda48db52, SHA-256 e4860f918dff079c4b2af14dfe73406780774bbb54f0ff3101d94018bf155e35. Both 1254 square; C2 corner RGB 242,223,213 not exact final matte. Crop hash independently matched lock. C2 preferred for layered nested arches, open bays and distinct asymmetric identity; heavier brass/feet, stronger wear and inferred hidden geometry remain. Artistic approval pending; no structural validation or paid reconstruction authorized. Preserve both candidates. Backend reference delivery not independently verified.
