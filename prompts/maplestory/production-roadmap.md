@@ -7,6 +7,10 @@
 
 ## Ludibrium — Mechanical Time Chamber (2026-12-05)
 
+## Approved geometry-first transition — 2026-12-05
+L03-B1 and B2 rejected as multi-view references: both substantially redesigned clock face, columns, platform rim and underside despite increased floor visibility. B2 followed manual attachment; backend delivery and cause unverified. Preserve original bytes in conversation archive Ludibrium_Failed_Viewpoint_Archive.zip (not repository binary storage). B1 SHA-256 22446d0435a7ca4aaa2d166aec48b672fd81289542e0198eafc5e86415c10f38; B2 SHA-256 0111e47006589cd7fdce444f0fcf6c00d5f89ace188f0a5402c6b71f143c1f0f. Both 1254 square; archive byte equality verified. Exclude both from geometry and texture references. Artistic Master V1 unchanged. Supersedes views-first sequencing: next L03-A unchanged single-image Meshy baseline, L03-E Blender inspection, L03-F component reconstruction assessment, L03-G modular correction/assembly if needed, L04 fidelity evaluation. Modular assembly secondary research track; prioritize native Blender hard-surface modeling and independent component reconstruction where justified. Render consistent viewpoints from corrected mesh; hidden geometry remains inferred until validated. No further viewpoint generation or Meshy submission authorized in this turn. No permanent series-wide standard changes.
+
+
 ### Ludibrium execution-order revision — approved 2026-12-05
 
 **L03-B preparation approved:** [locked exact prompt and sole active reference](generation-records/l03b-ludibrium-elevated-front.md). Await separate execution approval; one elevated front image only. No generation or Meshy submission.
