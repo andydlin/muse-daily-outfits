@@ -1,11 +1,15 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-12-05 | Current milestone: Ludibrium F06-B blueprint preserved; independent component research next**
+**Last updated: 2026-12-06 | Current milestone: Ludibrium component V1 approved; M03 preflight next**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 
 ## Ludibrium — Mechanical Time Chamber (2026-12-05)
+
+## M02-A1 approved; M03 handoff — 2026-12-06
+User approved Ludibrium Rear Mechanical Lift — Artistic Component V1 as experimental artistic component, not structural approval. Byte-identical named PNG archived in conversation: Ludibrium_Rear_Mechanical_Lift_Artistic_Component_V1.png, 2366120 bytes, SHA-256 b98438a348ac1f54d03691c0fb967affd28530a971c5e2ab5d43e2715cdd23ae independently verified. M03 proposed single-image baseline matching L03-A settings: Meshy 7.5 4K geometry, Meshy 7 4K PBR texture, enhancement/remesh/low-poly off, GLB, estimated 35 credits subject to current preflight. Codex to reuse existing API/intake/Blender infrastructure, verify exact input, current cost and allowance, seek explicit paid-task approval before submission; preserve raw output and inspect standalone geometry/materials with matched textured/clay multi-angle 1254 renders, no 256 previews. M04 integration and M05 comparison gated on review. F06-B remains unchanged structural blueprint; original island baseline unchanged. No paid task or new generation authorized by this approval. No permanent series-wide changes.
+
 
 ## F06-A/B structural blueprint preserved; independent component experiment approved — 2026-12-05
 User approved transition to independent Meshy component research; pause F06-C/D. Preserve F06-A and F06-B as structural research derivatives, not final artistic geometry. F06_AB_ChatGPT_Review.zip reports 103/103 protected paths unchanged, baseline fingerprints unchanged; rail moved Y .215 to .330 with two return brackets, overlap candidates 801 to 0, unintended rail depth samples 11 to 0, one intentional foot sample remains. F06-B left/right mean edge distances 1.71/4.20 px vs 5.81/12.22; right max 17.03 px, shoulder near (747,197) unresolved; silhouette 1210×983, 51 objects, six collections, 786 polygons. Hidden geometry provisional; raw scenes not independently inspected. User found primitive appearance insufficient for artistic objective. Next M01 isolate one rear lift structure from exact Artistic Master V1 and compare with F06-B spatial envelope; M02 prepare standalone artistic component reference, actual labeled active reference sheet and exact prompt for explicit approval, then separate single-image execution approval; M03 independent Meshy reconstruction only after settings/cost approval; M04 import/register in separate Blender derivative, preserve baseline and blueprint; M05 compare native/Meshy/hybrid under matched cameras. No new generation or paid task authorized yet. No permanent workflow change; no 256 previews.
