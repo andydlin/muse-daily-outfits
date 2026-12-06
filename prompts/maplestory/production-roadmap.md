@@ -1,11 +1,15 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-12-06 | Current milestone: Ludibrium DL3-B prompt locked; DL3-C execution pending**
+**Last updated: 2026-12-06 | Current milestone: Ludibrium DL3-C2 approved; DL3-D preflight next**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 
 ## Ludibrium — Mechanical Time Chamber (2026-12-05)
+
+## DL3-C2 artistic approval; DL3-D preparation — 2026-12-06
+User approved C2 as Ludibrium Left Mechanical Framework — Artistic Component V1. Byte-identical archive Ludibrium_Left_Mechanical_Framework_Artistic_Component_V1.png, 1254 × 1254, 1720241 bytes, SHA-256 e4860f918dff079c4b2af14dfe73406780774bbb54f0ff3101d94018bf155e35 independently verified against C2. Preserve C1, C2, original master, right lift and all prior scenes. Artistic approval only; hidden geometry inferred, background not exact matte, structural fit untested. DL3-D Codex preflight authorized, not paid submission: proposed Meshy 7.5 4K geometry, Meshy 7 4K PBR, enhancement/remesh/low-poly off, GLB only, 35 credits estimated subject to current API/pricing and allowance verification. Require separate explicit paid-task approval. Preserve raw GLB/maps/metadata and standalone scene; 20 matched 1254 textured/clay views, no 256 previews. Stop for review before DL3-E integration. No permanent workflow changes.
+
 
 DL3-B approved 2026-12-06: dedicated asymmetric left mechanical framework, not mirrored M03. [Exact prompt and sole active reference](generation-records/dl3-ludibrium-left-mechanical-framework.md) locked. U2 spatial guide only; DL02 optical checkpoint unchanged. Await separate DL3-C execution approval, one image; no paid task. Preserve all assets.
 
