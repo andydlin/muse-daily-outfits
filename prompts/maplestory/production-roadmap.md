@@ -1,11 +1,14 @@
 # MapleStory Islands — Production Roadmap
 
-**Last updated: 2026-12-06 | Current milestone: Ludibrium DL02 approved; M04-DL2 unified chamber next**
+**Last updated: 2026-12-06 | Current milestone: Ludibrium DL3-B prompt locked; DL3-C execution pending**
 
 > Start here when resuming production. This is a living status dashboard, not a replacement for canonical specifications or an authorization to generate. GitHub remains the source of truth.
 
 
 ## Ludibrium — Mechanical Time Chamber (2026-12-05)
+
+DL3-B approved 2026-12-06: dedicated asymmetric left mechanical framework, not mirrored M03. [Exact prompt and sole active reference](generation-records/dl3-ludibrium-left-mechanical-framework.md) locked. U2 spatial guide only; DL02 optical checkpoint unchanged. Await separate DL3-C execution approval, one image; no paid task. Preserve all assets.
+
 
 ## DL02 approved; M04-DL2 unified background chamber — 2026-12-06
 User approved DL02 Moderate at f/2 as Ludibrium Environmental Depth Layering — Experimental Checkpoint V1. Source M04_DL_ChatGPT_Review.zip / Review_Summary.md. Preserve all ten editable derivatives, M04, F06-B and raw assets. Codex reports 266/266 protected hashes unchanged, geometry/UV/corner-normal/image/material fingerprints unchanged, 22 renders at 1254. DL02 root XYZ (.539820,2.017762,.555688) BU, uniform scale .895156; island Y clearance 1.030 BU, retained rear geometry clearance 1.165 BU, disjoint Y intervals; zero lift-in-front hits at stride four (excludes retained native rear geometry and AA edges). Camera 58.150928 mm, 36×24 mm sensor, elevation approx 1.306°, saved shift, focus distance 3.042503 BU, circular f/2. Predicted crown/ring/rim blur 8.1/1.1/2.5 px; crown gradient RMS .0885 to .0277, clock face .0592 to .0593. Exact #F3E6DD exterior matte. DL00 rerender not pixel-identical (16685 RGBA pixels differ, mean absolute .00347 on 8-bit scale, max 26; cause unisolated). Detached support unresolved from alternate views, gear position and materials unchanged, hero/boss focus untested. F06-B remains physical structural blueprint; camera-composed experimental checkpoint only. DL01 compact and DL03 deep retained as diagnostics. M04-DL2 authorized existing assets only: separate derivative, preserve DL02 right lift and camera, independently position left arch and secondary clock, classify rails by physical versus environmental role, test projected junctions and support visibility, full-focus then f/2 matched comparisons and side/top diagnostics. No new generation, paid tasks, destructive edits, 256 previews or permanent standards. Stop for review before M05 or further development. Local scene integrity remains Codex-reported.
