@@ -293,3 +293,7 @@ User selects Fighter versus Papulatus and explicitly approves S2 Balanced as pro
 
 ## ES02-A Fighter placement approved — 2026-12-07
 User approves A (179 px projected posed height) after side-by-side comparison with original Fighter island composition master. Preserve B (200 px) and C (225 px) as alternatives. ES02 modular reuse is the preferred experimental encounter checkpoint, not final scale or universal standard. Preserve exact G1-C environment and existing Fighter source/Soft Textile V1 materials, pose and geometry. S2 remains provisional boss staging; actual Papulatus clearance unvalidated. Defer photographic lighting, material richness, framing and final character hierarchy refinement until both actual characters are assembled. Next proposed step: Papulatus identity and artistic direction research before any generation; no boss form, generation, paid task or asset modification authorized by this approval. Local scene integrity remains Codex-reported.
+
+
+## Papulatus independent development — 2026-12-07
+P00–P03 approved; P04-A1 active references, combat-ready pose and exact prompt locked in [generation record](generation-records/p04-papulatus-artistic-master.md). Next: separate single-image execution approval with manual reference attachments preferred; artistic review before P05 reconstruction and P06 Blender validation. Preserve Ludibrium ES02-A and all masters. No generation or paid task authorized; hidden geometry and physical scale provisional.
