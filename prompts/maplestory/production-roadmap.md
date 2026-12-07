@@ -297,3 +297,5 @@ User approves A (179 px projected posed height) after side-by-side comparison wi
 
 ## Papulatus independent development — 2026-12-07
 P00–P03 approved; P04-A1 active references, combat-ready pose and exact prompt locked in [generation record](generation-records/p04-papulatus-artistic-master.md). Next: separate single-image execution approval with manual reference attachments preferred; artistic review before P05 reconstruction and P06 Blender validation. Preserve Ludibrium ES02-A and all masters. No generation or paid task authorized; hidden geometry and physical scale provisional.
+
+Papulatus update: A1 generated and retained as identity-faithful baseline; user found literal sprite remodel insufficiently chibi. A2 revised artistic direction and exact prompt approved in [A2 record](generation-records/p04-a2-papulatus-chibi.md). Same three reference assets, Zakum primary artistic interpretation, Papulatus identity only, exclude A1 from active inputs. Await separate single-image execution approval. No permanent standards change or reconstruction.
