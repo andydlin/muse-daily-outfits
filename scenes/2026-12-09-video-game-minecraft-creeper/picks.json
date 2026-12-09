@@ -1,0 +1,41 @@
+{
+  "activated_at": "2026-12-09 ~08:54 PST",
+  "activation_id": "avatar-1796835261976772297-0",
+  "character": "Creeper",
+  "checked_at": "2026-12-09 ~09:10 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 557517,
+      "file": "making-something.mp4",
+      "md5": "c971e4fdecebce26dbc5dd60b66b149e",
+      "md5_match": true,
+      "md5_source": "c971e4fdecebce26dbc5dd60b66b149e",
+      "source": "workspace/avatars/avatar-1796835261976772297-0-making_something-attempt-0b3f00235235.mp4"
+    },
+    "waking": {
+      "bytes": 588945,
+      "file": "waking.mp4",
+      "md5": "bc37307dbbf4f17d96661114db246f86",
+      "md5_match": true,
+      "md5_source": "bc37307dbbf4f17d96661114db246f86",
+      "source": "workspace/avatars/avatar-1796835261976772297-0-waking-attempt-0da898afaf3c.mp4"
+    },
+    "working": {
+      "bytes": 588756,
+      "file": "working.mp4",
+      "md5": "a4298282429698186da0c55cc7dba3c3",
+      "md5_match": true,
+      "md5_source": "a4298282429698186da0c55cc7dba3c3",
+      "source": "workspace/avatars/avatar-1796835261976772297-0-working-attempt-084c3c85c491.mp4"
+    }
+  },
+  "date": "2026-12-09",
+  "front_sha_from_activation": "15fe7cd31b4d179f9fb2e80ff80df21ef9162b7b1ecd4138d30126999273db83",
+  "live_front_sha_from_activation": "bdc5921bb18c3df233546c3b2799a551e15e19cec2b750c85cbbf23b7ff942d9",
+  "live_image_sha256": "15fe7cd31b4d179f9fb2e80ff80df21ef9162b7b1ecd4138d30126999273db83",
+  "md5_verified": true,
+  "note_on_sha": "sha256 of the live image file at workspace/avatars/avatar-1796835261976772297-0.webp computed at check time equals the front sha from the activation record (15fe7cd3...); the activation-time live-front sha (bdc5921b...) is recorded separately above.",
+  "notes": "All 3 scene clips rendered on first check (~16 min after activation). Clips are generic animated variants of the live avatar; hair/props may differ from the approved front. Presented to user for review before any upload; nothing uploads until approved.",
+  "series": "Minecraft",
+  "theme": "video-game-minecraft-creeper"
+}
