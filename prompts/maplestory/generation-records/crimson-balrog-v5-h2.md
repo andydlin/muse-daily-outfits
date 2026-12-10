@@ -1,0 +1,14 @@
+# Crimson Balrog V5-H2 — localized head refinement
+
+2026-12-09. User approved the artistic direction and supplied the authoritative grounded foundation. Historical V5 byte identity is not established. Preparation record only; no generation yet.
+
+## Active references
+- R01 protected full foundation: 3FED32D5-5F65-443B-8537-AF7757CE9A26.webp, 1254 × 1254, SHA-256 2e14e5660c0103cb0084f97f24f5138cb33331d9c67ac42d41e883f3c1ced490. Context and anatomy authority, not editing target.
+- R02 sole editing target: V5_H2_R01_head_crop.png (legacy filename), 660 × 600, source half-open bounds (240,65)–(900,665), exact decoded RGB match verified. SHA-256 1a0847ca773ef3462c7cea77e1e681ebf75d31f9972586ff0479d9d5c32ff434.
+- Review sheet V5_H2_reference_sheet.jpg, SHA-256 9f81c41ba1f7f44db2510f7b3ffcd53371adc66a307224d43dcbfcb7b63f30d6. Review only. Assets are conversation files, not uploaded to GitHub by this record.
+
+## Resolved prompt
+Edit only the supplied localized head crop of the grounded Crimson Balrog miniature. Preserve framing, camera, lighting, facial identity and fierce-but-charming expression. Reduce both dark ram horns approximately 15–20% in overall linear extent, retaining their upward S curvature, attachment points and natural segmented construction. Make the horns dark satin-matte keratin with restrained natural grain, removing repetitive decorative embossing. Shorten the central ivory forehead horn approximately 10%, preserving its base and shape. Replace decorative embossed texture on the ivory facial skull and forehead horn with smooth warm ivory sculpted bone, subtle irregular natural grain and restrained satin highlights. Make the eyes deep ruby red with smaller highlights and less artificial glow; preserve eye shape and gaze. Preserve the muzzle, nose, teeth, mouth, fur, wings, shoulder armor, equipment, pose, background and all other features. Do not redesign the character or alter body proportions. Return exactly one localized crop candidate, matching the input framing. Premium photoreal handcrafted miniature craftsmanship, not cubby mascot styling.
+
+## Validation
+Percentages are provisional artistic targets, not measured results. Register candidate to source crop without distortion; assess horn silhouette and face landmarks. Prepare selective edit mask covering old and new horn silhouettes, forehead horn, ivory facial skull and eyes while protecting adjacent features. No final assembly until mask and candidate reviewed. Verify zero changed pixels outside authorized mask after any approved deterministic reassembly. Preserve source and prior checkpoints. Review intended encounter scale and actual uncropped 256 gallery presentation before further microscopic refinement. No permanent standards changes or paid reconstruction. Reference sheet shows intended inputs, not verified backend delivery.
