@@ -433,3 +433,7 @@ Preserve CB3D-02 as the approved geometry baseline and B0 as the archived neutra
 
 ## CB3D-03A lighting acceptance and CB3D-03B transition
 User approves B3 Cinematic Miniature as working Boss Studio lighting and B1 Dark Directional as dramatic alternate; preserve B0 and B2 independently. Authorize CB3D-03B non-destructive semantic material selection and validation only, using prior face-domain/UV techniques. Prioritize fur, horns/hooves, bone/teeth, eyes, wings and equipment; retain original geometry, maps and lighting. Diagnostic masks and scratch material-ID previews permitted; no physical splitting, artistic shader changes, paid tasks or encounter integration. Review selections before 03C. Parameters remain experimental; local scene verification pending Codex.
+
+## Crimson Balrog CB3D-03B — semantic material selections ready for review
+
+Preserve B3 Cinematic Miniature as the approved working lighting foundation and B1 Dark Directional as the approved alternate. Retain B0 and B2 independently. The CB3D-03B derivative registers 14 semantic face selectors and an interior-only variant on the continuous CB3D-02 mesh. The front and three-quarter validation views show broad coverage with deliberately unresolved material boundaries and hidden rear surfaces. No production shader, source mesh, source textures, lighting, or encounter assets were changed. Zero credits spent. Stop for approval before CB3D-03C. See the [Crimson Balrog development record](generation-records/crimson-balrog-v5-h2.md).
