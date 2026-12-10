@@ -1,0 +1,38 @@
+{
+  "activated_at": "2026-12-10 ~08:05 PST",
+  "activation_id": "avatar-1796918704769796835-0",
+  "character": "Espeon",
+  "checked_at": "2026-12-10 ~08:20 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 681934,
+      "file": "making-something.mp4",
+      "md5": "e177ec0f9da8619311c3084a629c58a6",
+      "md5_match": true,
+      "md5_source": "e177ec0f9da8619311c3084a629c58a6",
+      "source": "workspace/avatars/avatar-1796918704769796835-0-making_something-attempt-78fa97632153.mp4"
+    },
+    "waking": {
+      "bytes": 520947,
+      "file": "waking.mp4",
+      "md5": "456cef4ad9b7d9321245549cb99920a8",
+      "md5_match": true,
+      "md5_source": "456cef4ad9b7d9321245549cb99920a8",
+      "source": "workspace/avatars/avatar-1796918704769796835-0-waking-attempt-c7415b380b41.mp4"
+    },
+    "working": {
+      "bytes": 439017,
+      "file": "working.mp4",
+      "md5": "e32c822fe7ede741142d883c430733ca",
+      "md5_match": true,
+      "md5_source": "e32c822fe7ede741142d883c430733ca",
+      "source": "workspace/avatars/avatar-1796918704769796835-0-working-attempt-9fccd99ec6a7.mp4"
+    }
+  },
+  "date": "2026-12-10",
+  "live_front_image_sha256": "ab0968fb10a517bd93a60882ac1e6dc1fdff726dc2273ff3a003a0975376c06c",
+  "md5_verified": true,
+  "notes": "All 3 scene clips rendered on first check (~15 min after activation). Clips are generic animated variants of the live avatar; details (ears, gem, tail) may differ from the approved front. Presented to user for review before any upload; nothing uploads to GitHub until approved \u2014 gallery record and scenes push together after approval.",
+  "series": "Pok\u00e9mon",
+  "theme": "pokemon-espeon"
+}
