@@ -415,3 +415,7 @@ The study demonstrated substantial gains in facial dimensionality through indepe
 
 ## Crimson Balrog V5-H2 artistic checkpoint — 2026-12-09
 User accepts grounded H2 artistic candidate with smaller horns and richer eyes. Full-frame generation returned instead of localized crop; residual embossing and non-target drift remain. Preserve V5, H1 and H2 independently. H2 is current working artistic candidate for this development branch, not a replacement for registered floating combat master or reconstruction approval. Next proposed action: scale-aware review before further refinement or reconstruction preparation; separate approval required. See [generation record](generation-records/crimson-balrog-v5-h2.md). No permanent standards change.
+
+## Crimson Balrog CB3D-01 — reconstruction preparation complete
+
+The user designated the attached grounded V5-H2 JPEG as the approved artistic checkpoint and closed generative artistic refinement for this cycle. CB3D-01 verified and archived the exact attachment, reviewed the accessible 3D inventory, and proposed one single-image reconstruction for separate approval. No verified Crimson Balrog reconstruction surfaced in the inspected local archive or connected Meshy inventory. No task was submitted and zero credits were spent. Keep V5, H1, H2, the registered floating master, and parallel research tracks independent. See the [V5-H2 generation and preparation record](generation-records/crimson-balrog-v5-h2.md).

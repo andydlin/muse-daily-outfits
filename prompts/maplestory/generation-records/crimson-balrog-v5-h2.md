@@ -15,3 +15,11 @@ Percentages are provisional artistic targets, not measured results. Register can
 
 ## Execution and artistic acceptance — 2026-12-09
 One image returned (generation ID 937ac012-4a30-40e8-94ec-7ba745145146), full character rather than authorized localized crop. Smaller horns, shorter forehead horn and richer eyes visually improved; repetitive embossing persists and non-target anatomy/material drift observed. User accepts H2 as artistic checkpoint. Retain V5 and H1 independently. H2 is current working artistic candidate, not a pixel-preserving assembly or reconstruction approval. Exact horn reductions unmeasured. No further generation authorized.
+
+## CB3D-01 — reconstruction preparation complete
+
+The user supplied the approved grounded V5-H2 source as a JPEG attachment. The exact received file is 1254 × 1254, 297,502 bytes, SHA-256 `b39c0941131b8dec2477104e1cd5b8f80c4c722bf56eb544b6cbec1677b27b3c`. The production archive copy was verified byte-for-byte. This registers the supplied H2 attachment; the earlier generation record gives a generation ID but no original full-frame H2 byte digest for comparison. The V5 foundation, H1, and the registered Crimson Balrog foundational and floating masters retain their separate provenance. Jr. Balrog remains a separate design.
+
+H2 visibly defines the curved horns, skull brow, mouth opening and teeth, near claws, wing ribs, bone shoulder armor, strap, wristbands, and planted cloven hooves. Far-side gaps, membrane edges, and rear construction remain partly obscured or unseen. Repeated ornamental texture and photographed shading are visible in the input; relief conversion or baked illumination in future textures remains untested.
+
+Recommend one approval-gated single-image Meshy 7.5 Ultra 4K candidate with Meshy 7 4K PBR and original GLB preservation, estimated at 35 credits. The equivalent multi-view approach is deferred until same-pose, same-design evidence exists and a rear geometry gap justifies it. Review clay and PBR for physical part separation, then consider independently editable Boss lamp receivers and light-group passes using the Hero Studio methodology. Boss settings remain asset-specific. Zero credits spent, no generation or reconstruction submitted, no source or Blender scene changed, and no permanent numerical standard established.
