@@ -451,3 +451,6 @@ User approves C2 Sculpted Keratin and C3 Wing Membranes; preserve C1 and all ear
 ## Crimson Balrog CB3D-03D — advanced fur experiments complete
 
 Preserve B3, C1, approved C2 Sculpted Keratin and approved C3 Wing Membranes independently. Recommend D1 Rich Brown Textile for presentation review. D2 adds reversible native short-pile curves over the identical shader and improves close-up texture, with limited incremental benefit at 240 px. Preserve D2 independently. No combined D3 material, geometry edits, paid tasks, or island integration. Stop for artistic approval. See the [Crimson Balrog development record](generation-records/crimson-balrog-v5-h2.md).
+
+## CB3D-03D hybrid fur acceptance and D3 transition
+User approves Hybrid H2 as working fur treatment (D1 textile shader plus 363051 physical strands, length 0.0085 BU, radius 0.00030 BU, direction lean 0.55 as reported). Preserve D1 and all earlier pile variants independently. Authorize D3 combining Hybrid H2, approved C2 keratin and C3 membranes under locked B3 lighting, with matched baseline comparisons and boundary/geometry preservation validation. No further paid tasks, source mesh edits, new facial treatments or encounter integration. Review combined result before further development. Parameters experimental; local scene verification pending Codex.
