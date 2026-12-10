@@ -440,3 +440,7 @@ Preserve B3 Cinematic Miniature as the approved working lighting foundation and 
 
 ## CB3D-03B acceptance and CB3D-03C transition
 User approves experimental semantic material-control foundation and three independent artistic material experiments under B3: C1 Handcrafted Fur, C2 Sculpted Keratin (horns/hooves), C3 Wing Membranes. Preserve original geometry, UVs, maps, B0–B3 and selection checkpoints. Use validated interior regions, protect uncertain boundaries and retain original response elsewhere. Compare each independently against unchanged B3; no combined treatment until review. No paid tasks, physical splitting, geometry edits or encounter integration. Rear coverage secondary. No permanent standards promoted.
+
+## Crimson Balrog CB3D-03C — three independent material studies complete
+
+Keep B3 Cinematic Miniature, CB3D-02 geometry and the CB3D-03B selectors immutable. C1 Handcrafted Fur softens the material response while retaining sculpted tufts. C2 Sculpted Keratin gives the clearest reduction in horn and hoof gloss. C3 Wing Membranes adds a restrained deeper red while retaining visible ribs. Preserve all three independently for review. Six matched variant renders, zero credits, and no changes to geometry, source textures, lighting or encounter assets. No combined material treatment authorized. See the [Crimson Balrog development record](generation-records/crimson-balrog-v5-h2.md).
