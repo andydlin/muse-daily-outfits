@@ -426,3 +426,7 @@ The single authorized reconstruction of grounded V5-H2 succeeded. Meshy charged 
 
 ## CB3D-02 geometry acceptance and CB3D-03A transition
 User approves the Crimson Balrog single-image reconstruction as the preserved 3D geometry baseline and authorizes independent Boss Studio photographic lighting development (03A only). Preserve raw GLB, maps and intake scenes. Compare original-material lighting variants in scratch scenes with locked cameras and scale; prioritize face, front/three-quarter silhouette and sculptural depth. No additional Meshy expenditure, geometry edits, material edits, segmentation or encounter integration authorized. Review before 03B. Raw GLB validation remains local to Codex; no permanent standards promoted.
+
+## Crimson Balrog CB3D-03A — photographic lighting comparison complete
+
+Preserve CB3D-02 as the approved geometry baseline and B0 as the archived neutral-lighting control. Three independently editable Boss Studio derivatives were rendered and verified against B0 at two matched cameras. Recommend B3 Cinematic Miniature for artistic review, with B1 Dark Directional and B2 Sculpted Return retained as experimental alternatives. The study improved facial and wing separation through light alone. Gloss on the horns and texture-implied eye highlights remain visible. Zero Meshy credits. Await artistic approval before CB3D-03B or encounter integration. See the [Crimson Balrog research record](generation-records/crimson-balrog-v5-h2.md).
