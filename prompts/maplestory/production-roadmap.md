@@ -447,3 +447,7 @@ Keep B3 Cinematic Miniature, CB3D-02 geometry and the CB3D-03B selectors immutab
 
 ## CB3D-03C acceptance and CB3D-03D fur research transition
 User approves C2 Sculpted Keratin and C3 Wing Membranes; preserve C1 and all earlier checkpoints. Authorize independent D1 rich brown textile shader refinement and D2 physical short microfiber curves experiments under locked B3 lighting. D2 may add separate reversible curve objects only; preserve original mesh, UVs and maps. Restrict both to validated fur interiors with protected boundaries. Compare shader-only and physical fiber approaches with matched cameras and presentation-scale previews; measure silhouette changes, leakage and render overhead. No paid tasks, source mesh edits, combined D3 treatment or encounter integration until review. No permanent standards promoted.
+
+## Crimson Balrog CB3D-03D — advanced fur experiments complete
+
+Preserve B3, C1, approved C2 Sculpted Keratin and approved C3 Wing Membranes independently. Recommend D1 Rich Brown Textile for presentation review. D2 adds reversible native short-pile curves over the identical shader and improves close-up texture, with limited incremental benefit at 240 px. Preserve D2 independently. No combined D3 material, geometry edits, paid tasks, or island integration. Stop for artistic approval. See the [Crimson Balrog development record](generation-records/crimson-balrog-v5-h2.md).
