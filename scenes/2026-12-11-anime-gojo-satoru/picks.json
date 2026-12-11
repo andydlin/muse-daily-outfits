@@ -1,0 +1,38 @@
+{
+  "activated_at": "2026-12-11 ~08:12 PST",
+  "activation_id": "avatar-1797005520109042635-0",
+  "character": "Gojo Satoru",
+  "checked_at": "2026-12-11 ~08:27 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 497525,
+      "file": "making-something.mp4",
+      "md5": "929169243744614143139094ccc280a6",
+      "md5_match": true,
+      "md5_source": "929169243744614143139094ccc280a6",
+      "source": "workspace/avatars/avatar-1797005520109042635-0-making_something-attempt-6d5c6aa1a26c.mp4"
+    },
+    "waking": {
+      "bytes": 375682,
+      "file": "waking.mp4",
+      "md5": "90975cdd934c35cb16994cd59e22dbbd",
+      "md5_match": true,
+      "md5_source": "90975cdd934c35cb16994cd59e22dbbd",
+      "source": "workspace/avatars/avatar-1797005520109042635-0-waking-attempt-a21c8af8d977.mp4"
+    },
+    "working": {
+      "bytes": 329424,
+      "file": "working.mp4",
+      "md5": "d95e8a23dacee38ccc17ea6b3321a898",
+      "md5_match": true,
+      "md5_source": "d95e8a23dacee38ccc17ea6b3321a898",
+      "source": "workspace/avatars/avatar-1797005520109042635-0-working-attempt-690338eb600b.mp4"
+    }
+  },
+  "date": "2026-12-11",
+  "live_front_image_sha256": "c89b0aba1a9aa1c6667a44c66fd4b390d88060f00a4af717f38b92ba08a3b7ae",
+  "md5_verified": true,
+  "notes": "All 3 scene clips rendered on first check (~15 min after activation). Clips are generic animated variants of the live avatar; details (hair, blindfold) may differ from the approved front. Presented to user for review before any upload; nothing uploads to GitHub until approved \u2014 gallery record and scenes push together after approval.",
+  "series": "Jujutsu Kaisen",
+  "theme": "anime-gojo-satoru"
+}
