@@ -1,0 +1,38 @@
+{
+  "activated_at": "2026-12-14 ~07:35 PST",
+  "activation_id": "avatar-1797262498003824280-0",
+  "character": "Flareon",
+  "checked_at": "2026-12-14 ~07:52 PST",
+  "clips": {
+    "waking": {
+      "bytes": 476236,
+      "file": "waking.mp4",
+      "md5": "3c1b2909c9c0b5bf98f08f7c38ea367c",
+      "md5_match": true,
+      "md5_source": "3c1b2909c9c0b5bf98f08f7c38ea367c",
+      "source": "workspace/avatars/avatar-1797262498003824280-0-waking-attempt-db71166d8760.mp4"
+    },
+    "working": {
+      "bytes": 660785,
+      "file": "working.mp4",
+      "md5": "4f24a2c5d8d441278297bb766d426bd3",
+      "md5_match": true,
+      "md5_source": "4f24a2c5d8d441278297bb766d426bd3",
+      "source": "workspace/avatars/avatar-1797262498003824280-0-working-attempt-03ad3b0672b3.mp4"
+    },
+    "making-something": {
+      "bytes": 675456,
+      "file": "making-something.mp4",
+      "md5": "9204a6f981f22667d86004b9d6d31b71",
+      "md5_match": true,
+      "md5_source": "9204a6f981f22667d86004b9d6d31b71",
+      "source": "workspace/avatars/avatar-1797262498003824280-0-making_something-attempt-797cf4ca98cf.mp4"
+    }
+  },
+  "date": "2026-12-13",
+  "live_front_image_sha256": "aae0c05e37773595253d8b900f3e7bc9a92e59b1e0ac0ddfbdaf9ef9abed5b5a",
+  "md5_verified": true,
+  "notes": "All 3 scene clips rendered on first check (~17 min after activation). Clips are generic animated variants of the live avatar; details (mane, tail) may differ from the approved front. Presented to user for review before any upload; nothing uploads to GitHub until approved — gallery record and scenes push together after approval. Note: Dec 12 Teemo record and clips also still awaiting approval; when pushing, Teemo (Dec 12) and Flareon (Dec 13) both need to land in date order, newest first.",
+  "series": "Pokémon",
+  "theme": "pokemon-flareon"
+}
