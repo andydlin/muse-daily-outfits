@@ -1,0 +1,37 @@
+{
+  "activation_id": "avatar-1797538433656057823-0",
+  "character": "Killua",
+  "checked_at": "2026-12-17 ~12:29 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 483660,
+      "file": "making-something.mp4",
+      "md5": "35da07f926e9dba688cdfb87b18d2d06",
+      "md5_match": true,
+      "md5_source": "35da07f926e9dba688cdfb87b18d2d06",
+      "source": "workspace/avatars/avatar-1797538433656057823-0-making_something-attempt-6141b5e6b59e.mp4"
+    },
+    "waking": {
+      "bytes": 267732,
+      "file": "waking.mp4",
+      "md5": "4c13267fe706b9b1024c6a3dd25d7268",
+      "md5_match": true,
+      "md5_source": "4c13267fe706b9b1024c6a3dd25d7268",
+      "source": "workspace/avatars/avatar-1797538433656057823-0-waking-attempt-01f3f1c8d18e.mp4"
+    },
+    "working": {
+      "bytes": 394482,
+      "file": "working.mp4",
+      "md5": "d502a42407fb3782f0e2448723831363",
+      "md5_match": true,
+      "md5_source": "d502a42407fb3782f0e2448723831363",
+      "source": "workspace/avatars/avatar-1797538433656057823-0-working-attempt-1879b7f3ebe2.mp4"
+    }
+  },
+  "date": "2026-12-17",
+  "live_front_image_sha256": "d70c553dbea47eed99135ba2161ca39295694bf86f3b204a6ff7130eec5b148a",
+  "md5_verified": true,
+  "notes": "All 3 scene clips (waking, working, making-something) present on avatar.get for live activation avatar-1797538433656057823-0 and copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly. Presented to user for review before any GitHub upload; nothing pushed.",
+  "series": "Hunter x Hunter",
+  "theme": "anime-hunter-x-hunter-killua"
+}
