@@ -1,0 +1,38 @@
+{
+  "activated_at": "2026-12-16 ~18:12 PST",
+  "activation_id": "avatar-1797473490697092947-0",
+  "character": "Kuromi",
+  "checked_at": "2026-12-16 ~18:28 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 549712,
+      "file": "making-something.mp4",
+      "md5": "ef40d685b2af91e11779fa1a1076e883",
+      "md5_match": true,
+      "md5_source": "ef40d685b2af91e11779fa1a1076e883",
+      "source": "workspace/avatars/avatar-1797473490697092947-0-making_something-attempt-46bca3dd3923.mp4"
+    },
+    "waking": {
+      "bytes": 344675,
+      "file": "waking.mp4",
+      "md5": "d8da0e9387c6a84c10c60cfe64d0f14b",
+      "md5_match": true,
+      "md5_source": "d8da0e9387c6a84c10c60cfe64d0f14b",
+      "source": "workspace/avatars/avatar-1797473490697092947-0-waking-attempt-7a6ba10cdb66.mp4"
+    },
+    "working": {
+      "bytes": 334286,
+      "file": "working.mp4",
+      "md5": "2fa4abec9596ad0f499fa5728f9e6b8e",
+      "md5_match": true,
+      "md5_source": "2fa4abec9596ad0f499fa5728f9e6b8e",
+      "source": "workspace/avatars/avatar-1797473490697092947-0-working-attempt-9cce0942f6dd.mp4"
+    }
+  },
+  "date": "2026-12-14",
+  "live_front_image_sha256": "258c31c8206c3149321ae96930d1a5ed4bdc3d5f3698793019566b547476739e",
+  "md5_verified": true,
+  "notes": "All 3 scene clips rendered on first check (~16 min after activation). Clips are generic animated variants of the live avatar; details (jester ears, devil tail) may differ from the approved front. Presented to user for review before any upload; nothing uploads to GitHub until approved \u2014 gallery record and scenes push together after approval, inserted in date order (Kuromi Dec 14 before Sage Dec 15 if Sage is still unpushed; Leafeon Dec 16 already pushed, gallery at 63). Sage (Dec 15) clips still awaiting approval.",
+  "series": "Sanrio",
+  "theme": "anime-sanrio-kuromi"
+}
