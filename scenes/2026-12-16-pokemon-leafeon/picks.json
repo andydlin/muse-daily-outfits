@@ -1,0 +1,38 @@
+{
+  "activated_at": "2026-12-16 ~15:00 PST",
+  "activation_id": "avatar-1797461858918889189-0",
+  "character": "Leafeon",
+  "checked_at": "2026-12-16 ~15:15 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 563513,
+      "file": "making-something.mp4",
+      "md5": "8506eb2a9fd7ba2e45e35298dcb0015c",
+      "md5_match": true,
+      "md5_source": "8506eb2a9fd7ba2e45e35298dcb0015c",
+      "source": "workspace/avatars/avatar-1797461858918889189-0-making_something-attempt-dfeda647c77a.mp4"
+    },
+    "waking": {
+      "bytes": 442996,
+      "file": "waking.mp4",
+      "md5": "ae0bd766938d35d33ce133ce88eb21cc",
+      "md5_match": true,
+      "md5_source": "ae0bd766938d35d33ce133ce88eb21cc",
+      "source": "workspace/avatars/avatar-1797461858918889189-0-waking-attempt-2e7de8b3f71b.mp4"
+    },
+    "working": {
+      "bytes": 339089,
+      "file": "working.mp4",
+      "md5": "49cf67ea8d242d84d8d5dabf5474af95",
+      "md5_match": true,
+      "md5_source": "49cf67ea8d242d84d8d5dabf5474af95",
+      "source": "workspace/avatars/avatar-1797461858918889189-0-working-attempt-394039cfb295.mp4"
+    }
+  },
+  "date": "2026-12-16",
+  "live_front_image_sha256": "8a81835f8323e2b69600596e8cd9b6d349dcf61192ba69cbc8433772941fd5a0",
+  "md5_verified": true,
+  "notes": "All 3 scene clips rendered on first check (~15 min after activation). Clips are generic animated variants of the live avatar; details (leaf ears, tail) may differ from the approved front. Presented to user for review before any upload; nothing uploads to GitHub until approved \u2014 gallery record and scenes push together after approval. Note: Sage (Dec 15) clips presented Dec 16 ~00:47 PST still awaiting approval; Dec 14 Kuromi fronts still awaiting the user's pick. If approvals land, push in date order.",
+  "series": "Pokemon",
+  "theme": "pokemon-leafeon"
+}
