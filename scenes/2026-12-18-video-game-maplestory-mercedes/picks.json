@@ -1,0 +1,37 @@
+{
+  "activation_id": "avatar-1797611345584842792-0",
+  "character": "Mercedes",
+  "checked_at": "2026-12-18 ~08:45 PST",
+  "clips": {
+    "making-something": {
+      "bytes": 704182,
+      "file": "making-something.mp4",
+      "md5": "06c768eafe75b87aedd3ad78e92fa9c2",
+      "md5_match": true,
+      "md5_source": "06c768eafe75b87aedd3ad78e92fa9c2",
+      "source": "workspace/avatars/avatar-1797611345584842792-0-making_something-attempt-25efb7f866d8.mp4"
+    },
+    "waking": {
+      "bytes": 577643,
+      "file": "waking.mp4",
+      "md5": "396d1c451b9f5526ecf85ae3ca3a0533",
+      "md5_match": true,
+      "md5_source": "396d1c451b9f5526ecf85ae3ca3a0533",
+      "source": "workspace/avatars/avatar-1797611345584842792-0-waking-attempt-2ae2d0935ce2.mp4"
+    },
+    "working": {
+      "bytes": 545417,
+      "file": "working.mp4",
+      "md5": "12877645e0256cc134e033dfb92464ec",
+      "md5_match": true,
+      "md5_source": "12877645e0256cc134e033dfb92464ec",
+      "source": "workspace/avatars/avatar-1797611345584842792-0-working-attempt-47fb3cfb9e0d.mp4"
+    }
+  },
+  "date": "2026-12-18",
+  "live_front_image_sha256": "8b3d12a22c0165019c87d99f82b3e80ba7996d860f66b01ca73922dbd08d652a",
+  "md5_verified": true,
+  "notes": "All 3 scene clips (waking, working, making-something) present on avatar.get for live activation avatar-1797611345584842792-0 and copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly. Presented to user for review before any GitHub upload; nothing pushed.",
+  "series": "MapleStory",
+  "theme": "video-game-maplestory-mercedes"
+}
