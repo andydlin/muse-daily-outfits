@@ -1,0 +1,37 @@
+{
+  "activation_id": "avatar-1797795048273007353-0",
+  "character": "Todoroki",
+  "checked_at": "2026-12-20 ~18:07 PST (regenerated check 20)",
+  "clips": {
+    "making-something": {
+      "bytes": 575540,
+      "file": "making-something.mp4",
+      "md5": "3dfb13d299d468d251332bce6414ac6f",
+      "md5_match": true,
+      "md5_source": "3dfb13d299d468d251332bce6414ac6f",
+      "source": "workspace/avatars/avatar-1797795048273007353-0-making_something-attempt-3da4d26459a2.mp4"
+    },
+    "waking": {
+      "bytes": 486922,
+      "file": "waking.mp4",
+      "md5": "a8491d3a9561474ae305abc6fa0df80e",
+      "md5_match": true,
+      "md5_source": "a8491d3a9561474ae305abc6fa0df80e",
+      "source": "workspace/avatars/avatar-1797795048273007353-0-waking-attempt-d314128b0807.mp4"
+    },
+    "working": {
+      "bytes": 589732,
+      "file": "working.mp4",
+      "md5": "7a44609a0a8e46dd359c7f90e4b945ed",
+      "md5_match": true,
+      "md5_source": "7a44609a0a8e46dd359c7f90e4b945ed",
+      "source": "workspace/avatars/avatar-1797795048273007353-0-working-attempt-889c442126d0.mp4"
+    }
+  },
+  "date": "2026-12-20",
+  "live_front_image_sha256": "f607bb5e0c4b95b8699a3baaac666faaee9ce3c128050284c631ff1fd6ea29b7",
+  "md5_verified": true,
+  "notes": "Regenerated fresh ~11:31 PST Dec 20 after original activation avatar-1797788438447599954-0 stalled with no scene clips; new activation avatar-1797795048273007353-0, same approved design. Regenerated checks 1-19 (11:47-17:47 PST) found no waking/working/making-something clips; check 20 at ~18:07 PST found all 3 present on avatar.get (video_available=true) and copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly: frames show navy suit, beige vest/belt, navy shorts, white boots, half-white (character right) half-red wig matching front; waking eyes closed arms raised, working adds headphones/laptop with lower body out of frame and eyes closed, making-something holds a glowing orb covering vest center. Presented to user for review before any GitHub upload; nothing pushed.",
+  "series": "My Hero Academia",
+  "theme": "anime-my-hero-academia-todoroki"
+}
