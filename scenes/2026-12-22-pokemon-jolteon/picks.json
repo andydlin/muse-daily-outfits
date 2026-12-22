@@ -1,0 +1,37 @@
+{
+  "activation_id": "avatar-1797966389087824578-0",
+  "character": "Jolteon",
+  "checked_at": "2026-12-22 ~11:22 PST (scene-clips check 1)",
+  "clips": {
+    "waking": {
+      "bytes": 421638,
+      "file": "waking.mp4",
+      "md5": "38181409354eb92d03e80f4e5a3fe6e9",
+      "md5_match": true,
+      "md5_source": "38181409354eb92d03e80f4e5a3fe6e9",
+      "source": "workspace/avatars/avatar-1797966389087824578-0-waking-attempt-1f3f181578fb.mp4"
+    },
+    "working": {
+      "bytes": 339819,
+      "file": "working.mp4",
+      "md5": "642e5d655e6b06cc652d773504552c59",
+      "md5_match": true,
+      "md5_source": "642e5d655e6b06cc652d773504552c59",
+      "source": "workspace/avatars/avatar-1797966389087824578-0-working-attempt-042a7826beb7.mp4"
+    },
+    "making-something": {
+      "bytes": 552989,
+      "file": "making-something.mp4",
+      "md5": "128c588df718b7987b1599ec9c8f94d3",
+      "md5_match": true,
+      "md5_source": "128c588df718b7987b1599ec9c8f94d3",
+      "source": "workspace/avatars/avatar-1797966389087824578-0-making_something-attempt-68da41706eff.mp4"
+    }
+  },
+  "date": "2026-12-22",
+  "live_front_image_sha256": "533376caf871f17ccfa0cde6854f772380dd912b17f5d71920ef947596fac1ae",
+  "md5_verified": true,
+  "notes": "Jolteon (Pokemon) scene-clips check 1 at ~11:22 PST Dec 22, 2026 found all 3 clips already rendered on avatar.get (video_available=true) for activation avatar-1797966389087824578-0, copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly: thumbnails show yellow zip-up hoodie open at front, pointed ears with black inner, white spiky ruff, and spiky tail on character's right in waking/making-something matching the front; waking arms raised, working adds cream headphones and a yellow laptop with tail/lower body out of frame, making-something holds a glowing golden orb covering the ruff/zip center. Presented to user for review before any GitHub upload; nothing pushed.",
+  "series": "Pokémon",
+  "theme": "pokemon-jolteon"
+}
