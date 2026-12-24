@@ -1,0 +1,39 @@
+{
+  "activation_id": "avatar-1798129204975043474-0",
+  "back_sha256": "932b0215c625d1b9eddd7f1a6165cae61fe56f21418c3150390d113542a54bd7",
+  "character": "Mei",
+  "checked_at": "2026-12-24 ~08:36 PST (scene-clips check 1)",
+  "clips": {
+    "making-something": {
+      "bytes": 633886,
+      "file": "making-something.mp4",
+      "md5": "573fef277d8bbfdb6828aebbf0299f23",
+      "md5_match": true,
+      "md5_source": "573fef277d8bbfdb6828aebbf0299f23",
+      "source": "workspace/avatars/avatar-1798129204975043474-0-making_something-attempt-7cd4e27eeb20.mp4"
+    },
+    "waking": {
+      "bytes": 518108,
+      "file": "waking.mp4",
+      "md5": "87c4bb9ac0cc135cfe64bf1dba29b22e",
+      "md5_match": true,
+      "md5_source": "87c4bb9ac0cc135cfe64bf1dba29b22e",
+      "source": "workspace/avatars/avatar-1798129204975043474-0-waking-attempt-761de84c5bbd.mp4"
+    },
+    "working": {
+      "bytes": 527491,
+      "file": "working.mp4",
+      "md5": "3fb10cdb325898ecacc255555f88532a",
+      "md5_match": true,
+      "md5_source": "3fb10cdb325898ecacc255555f88532a",
+      "source": "workspace/avatars/avatar-1798129204975043474-0-working-attempt-0f0c2e98bad2.mp4"
+    }
+  },
+  "date": "2026-12-24",
+  "front_sha256": "49d7ad2dede0a6ac649dfd980df60d3112b0bcedc0103dfae1192cd888cf567f",
+  "live_front_image_sha256": "49d7ad2dede0a6ac649dfd980df60d3112b0bcedc0103dfae1192cd888cf567f",
+  "md5_verified": true,
+  "notes": "Mei (Overwatch) scene-clips check 1 at ~08:36 PST Dec 24, 2026 found all 3 clips already rendered (avatar.get video_available=true) for activation avatar-1798129204975043474-0, copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly: thumbnails show blue-white parka with fur trim and orange accents, round glasses, and blue snow boots with orange laces matching the front; waking arms raised with eyes closed, brown top bun mostly hidden and frost tank visible at side; working in side profile adds cream headphones and a blue-orange laptop, brown top bun and snowflake hairpin visible, frost tank replaced/hidden as a blue backpack and boots/lower body out of frame; making-something holds a glowing icy orb covering the parka center/zip, top bun and hairpin visible, frost tank not visible. Presented to user for review before any GitHub upload; nothing pushed.",
+  "series": "Overwatch",
+  "theme": "video-game-overwatch-mei"
+}
