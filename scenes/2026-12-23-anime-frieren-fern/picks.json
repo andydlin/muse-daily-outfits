@@ -1,0 +1,37 @@
+{
+  "activation_id": "avatar-1798137743862449284-0",
+  "character": "Fern",
+  "checked_at": "2026-12-24 ~10:58 PST (scene-clips check)",
+  "clips": {
+    "making-something": {
+      "bytes": 538089,
+      "file": "making-something.mp4",
+      "md5": "7a68b3785b829df9b9543ac1893c3a56",
+      "md5_match": true,
+      "md5_source": "7a68b3785b829df9b9543ac1893c3a56",
+      "source": "workspace/avatars/avatar-1798137743862449284-0-making_something-attempt-3c82dac808c4.mp4"
+    },
+    "waking": {
+      "bytes": 507507,
+      "file": "waking.mp4",
+      "md5": "69b2bfd8e6ca9598965290ac6a73729f",
+      "md5_match": true,
+      "md5_source": "69b2bfd8e6ca9598965290ac6a73729f",
+      "source": "workspace/avatars/avatar-1798137743862449284-0-waking-attempt-af27ba9e7ae4.mp4"
+    },
+    "working": {
+      "bytes": 410918,
+      "file": "working.mp4",
+      "md5": "182046ad1f331c158667563316532e10",
+      "md5_match": true,
+      "md5_source": "182046ad1f331c158667563316532e10",
+      "source": "workspace/avatars/avatar-1798137743862449284-0-working-attempt-3c319a48b109.mp4"
+    }
+  },
+  "date": "2026-12-23",
+  "live_front_image_sha256": "d8bbe186d0f2404dd21f28104ac30f0e12c92e40166dfecb2e1b24def5f57dc4",
+  "md5_verified": true,
+  "notes": "Fern (Frieren) Dec 23 anime slot, scene-clips check at ~10:58 PST Dec 24, 2026 found all 3 clips already rendered (avatar.get video_available=true) for activation avatar-1798137743862449284-0, copied MD5-verified. Clips are generic animated variants and may not match the approved front exactly: thumbnails show long purple wig, white mage dress with gold trim, black belt, and brown boots matching the front; waking arms raised eyes closed with staff in character's left hand; working in side profile adds cream headphones and a white/gold laptop, staff/belt/boots out of frame or hidden; making-something holds a glowing purple orb covering the belt center, staff not visible. Presented to user for review before any GitHub upload; nothing pushed. Push on approval will insert Dec 23 between Mei Dec 24 and Jolteon Dec 22.",
+  "series": "Frieren",
+  "theme": "anime-frieren-fern"
+}
